@@ -4,8 +4,8 @@ Welcome to the create_autonomy wiki!
 
 1. [Getting started](wiki/Getting-started)
 
-        a. [ROS Melodic](wiki/Installing-ROS-Melodic)
+    a. [ROS Melodic](wiki/Installing-ROS-Melodic)
 
-        b. [Gazebo 9](wiki/Installing-Gazebo-9)
+    b. [Gazebo 9](wiki/Installing-Gazebo-9)
 
 2. [Remote connection](wiki/)
