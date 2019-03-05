@@ -8,4 +8,6 @@ Welcome to the create_autonomy wiki!
 
     b. [Gazebo 9](wiki/Installing-Gazebo-9)
 
+    c. (optional) [Setup Docker](wiki/Setup-Docker)
+
 2. [Remote connection](wiki/Remote-connection)
