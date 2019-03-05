@@ -8,4 +8,4 @@ Welcome to the create_autonomy wiki!
 
     b. [Gazebo 9](wiki/Installing-Gazebo-9)
 
-2. [Remote connection](wiki/)
+2. [Remote connection](wiki/Remote-connection)
