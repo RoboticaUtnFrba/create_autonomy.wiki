@@ -4,6 +4,6 @@ Welcome to the create_autonomy wiki!
 
 1. [Installation instructions](wiki/Installation-instructions)
 
-    a. [ROS Melodic install](wiki/Installing-ROS-Melodic)
+    a. [ROS Melodic](wiki/Installing-ROS-Melodic)
 
-    b. [Gazebo 9 install](wiki/Installing-Gazebo-9)
+    b. [Gazebo 9](wiki/Installing-Gazebo-9)
