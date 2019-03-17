@@ -15,7 +15,7 @@ Check the IP of the device that says *Raspberry Pi*.
 #### Configuring robot
 
 ```sh
-$ ssh pi@<ROBOT_IP>
+$ ssh pi@pi.local
 ```
 
 This process will request you the password.
