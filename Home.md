@@ -9,3 +9,7 @@
     c. (optional) [Setup Docker](wiki/Setup-Docker)
 
 2. [Remote connection](wiki/Remote-connection)
+
+3. Localization and mapping
+
+4. Navigation and planning
