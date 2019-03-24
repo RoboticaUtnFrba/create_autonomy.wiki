@@ -6,7 +6,9 @@
 
     b. [Gazebo 9](wiki/Installing-Gazebo-9)
 
-    c. (optional) [Setup Docker](wiki/Setup-Docker)
+    c. [Setup Docker](wiki/Setup-Docker) (optional)
+
+    d. Project structure
 
 2. [Remote connection](wiki/Remote-connection)
 
