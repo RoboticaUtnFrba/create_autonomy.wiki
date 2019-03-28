@@ -41,7 +41,7 @@ If you have a custom `/etc/docker/daemon.json`, the `nvidia-docker2` package mig
 Install the repository for your distribution by following the instructions here.
 
       ```bash
-      $ wcurl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | \
+      $ curl -s -L https://nvidia.github.io/nvidia-docker/gpgkey | \
         sudo apt-key add -
       $ distribution=$(. /etc/os-release;echo $ID$VERSION_ID)
       $ curl -s -L https://nvidia.github.io/nvidia-docker/$distribution/nvidia-docker.list | \
