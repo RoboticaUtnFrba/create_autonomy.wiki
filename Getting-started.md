@@ -60,8 +60,6 @@ $ sudo apt-get install python-rosdep python-catkin-tools
     $ git clone https://github.com/RoboticaUtnFrba/create_autonomy.git
     ```
 
-    **Note:** this approach will be changed with a next PR using `vcstool`.
-
 3. Compile RTIMULib2
     ```bash
     $ cd ~/create_ws/src/RTIMULib2/Linux && mkdir build && cd build
