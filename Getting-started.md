@@ -44,7 +44,7 @@ This package wraps the C++ library [libcreate][libcreate], which uses iRobot's [
 * Ubuntu packages: `python-rosdep`, `python-catkin-tools`
 
 ``` bash
-$ sudo apt-get install python-rosdep python-catkin-tools
+$ sudo apt-get install git python-rosdep python-catkin-tools
 ```
 
 #### Compiling
