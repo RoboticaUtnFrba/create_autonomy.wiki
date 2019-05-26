@@ -77,7 +77,7 @@ $ sudo apt-get install git python-rosdep python-catkin-tools
     $ sudo apt install -y python3-vcstool
     $ vcs import src < src/create_autonomy/<DEVICE>.repos
     $ rosdep update
-    $ rosdep install --from-paths src -i
+    $ rosdep install --from-paths src -i -y
     ```
 
 4. Build  
