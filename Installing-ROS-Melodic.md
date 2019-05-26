@@ -11,7 +11,7 @@ If you experience issues connecting to the keyserver, you can try substituting h
 ```bash
 $ sudo apt-get update
 
-$ sudo apt install ros-melodic-desktop-full
+$ sudo apt install ros-melodic-desktop
 
 $ sudo rosdep init
 
