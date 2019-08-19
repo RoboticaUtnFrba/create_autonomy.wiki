@@ -75,7 +75,13 @@ This repository contain the Dockerfile. Move into the directory containing the f
 The command below will **create** the container from the base image if it doesn't exist and log you in.
 
 ```bash
-make create-melodic-gazebo9
+make create-<ROS_DISTRO>-nvidia
+```
+
+Eg:
+
+```bash
+make create_kinetic_nvidia
 ```
 
 ## Step 4: Start the container
@@ -83,7 +89,13 @@ make create-melodic-gazebo9
 To make it easier, execute the following command.
 
 ```bash
-./launch_docker.sh -d create_nvidia
+./launch_docker.sh -d create_<ROS_DISTRO>_nvidia
+```
+
+Eg:
+
+```bash
+./launch_docker.sh -d create_kinetic_nvidia
 ```
 
 Every time you launch the Docker container, you'll need to compile the workspace and source:
