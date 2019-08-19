@@ -16,5 +16,5 @@ Check if everything worked fine:
 
 ```bash
 $ gazebo --version
-9.6
+9.x
 ```
