@@ -44,52 +44,71 @@ This package wraps the C++ library [libcreate][libcreate], which uses iRobot's [
 * Ubuntu packages: `python-rosdep`, `python-catkin-tools`
 
 ``` bash
-$ sudo apt-get install git python-rosdep python-catkin-tools
+sudo apt-get install git python-rosdep python-catkin-tools
 ```
 
 #### Compiling
 
 1. Create a catkin workspace
-    ``` bash
-    $ mkdir -p ~/create_ws/src
-    ```
+
+``` bash
+mkdir -p ~/create_ws/src
+```
 
 2. Clone this repo
-    ``` bash
-    $ cd ~/create_ws/src
-    $ git clone https://github.com/RoboticaUtnFrba/create_autonomy.git
-    ```
+
+``` bash
+cd ~/create_ws/src
+
+git clone https://github.com/RoboticaUtnFrba/create_autonomy.git
+```
 
 3. Compile RTIMULib2
-    ```bash
-    $ cd ~/create_ws/src/RTIMULib2/Linux && mkdir build && cd build
-    $ sudo apt-get install -y libqt4-dev
-    $ cmake ..
-    $ make -j4
-    $ sudo make install
-    $ sudo ldconfig
-    ```
+
+```bash
+cd ~/create_ws/src/RTIMULib2/Linux && mkdir build && cd build
+
+sudo apt-get install -y libqt4-dev
+
+cmake ..
+
+make -j4
+
+sudo make install
+
+sudo ldconfig
+```
 
 3. Install dependencies
-    ``` bash
-    $ sudo apt-get install -y gstreamer1.0-tools libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libgstreamer-plugins-good1.0-dev
-    $ cd ~/create_ws
-    $ sudo apt install -y python3-vcstool
-    $ vcs import src < src/create_autonomy/<DEVICE>.repos
-    $ rosdep update
-    $ rosdep install --from-paths src -i -y
-    ```
+
+``` bash
+sudo apt-get install -y gstreamer1.0-tools libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libgstreamer-plugins-good1.0-dev
+
+cd ~/create_ws
+
+sudo apt install -y python3-vcstool
+
+vcs import src < src/create_autonomy/<DEVICE>.repos
+
+rosdep update
+
+rosdep install --from-paths src -i -y
+```
 
 4. Build  
-    ``` bash
-    $ cd ~/create_ws
-    $ catkin_make
-    ```
+
+``` bash
+cd ~/create_ws
+
+catkin_make
+```
+
 #### USB Permissions
 5. In order to connect to Create over USB, ensure your user is in the dialout group
-    ``` bash
-    $ sudo usermod -a -G dialout $USER
-    ```
+
+``` bash
+sudo usermod -a -G dialout $USER
+```
 
 6. Logout and login for permission to take effect
 
@@ -98,9 +117,10 @@ $ sudo apt-get install git python-rosdep python-catkin-tools
 ### Setup
 
 1. After compiling from source, **don't forget to source your workspace**:
-    ``` bash
-    $ source ~/create_ws/devel/setup.bash
-    ```
+
+``` bash
+source ~/create_ws/devel/setup.bash
+```
 
 2. Connect computer to Create's 7-pin serial port
 
@@ -109,8 +129,9 @@ $ sudo apt-get install git python-rosdep python-catkin-tools
 ### Launch files
 
 For Create 2 (Roomba 600/700 series):
+
 ``` bash
-$ roslaunch ca_driver create_2.launch
+roslaunch ca_driver create_2.launch
 ```
 
 #### Launch file arguments
@@ -121,7 +142,7 @@ $ roslaunch ca_driver create_2.launch
 For example, if you would like to disable the robot description and provide a custom configuration file:
 
 ```bash
-$ roslaunch ca_driver create_2.launch config:=/abs/path/to/config.yaml desc:=false
+roslaunch ca_driver create_2.launch config:=/abs/path/to/config.yaml desc:=false
 ```
 
 ### Parameters
@@ -200,7 +221,7 @@ angular.z (+)     Rotate counter-clockwise (rad/s)
 `ca_tools` comes with a launch file for teleoperating Create with a joystick.
 
 ``` bash
-$ roslaunch ca_tools joy_teleop.launch [joy_config:=xbox360]
+roslaunch ca_tools joy_teleop.launch [joy_config:=xbox360]
 ```
 
 There exists configuration files for the [Xbox 360 wired controller](https://www.amazon.ca/Microsoft-Xbox-360-Wired-Controller/dp/B003ZSN600) and the [Logitech F710 controller](http://gaming.logitech.com/en-ca/product/f710-wireless-gamepad). You can adapt these files for your preferred joystick configuration.
