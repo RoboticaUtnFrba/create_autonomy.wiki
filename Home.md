@@ -8,7 +8,7 @@
 
     c. [Setup Docker](wiki/Setup-Docker) (optional)
 
-    d. Project structure
+    d. [Project structure](wiki/Project-structure)
 
 2. [Remote connection](wiki/Remote-connection)
 
