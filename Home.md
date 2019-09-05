@@ -12,6 +12,8 @@
 
 2. [Remote connection](wiki/Remote-connection)
 
-3. Localization and mapping
+3. [Launching options](wiki/Launching-options)
 
-4. Navigation and planning
+4. Localization and mapping
+
+5. Navigation and planning
