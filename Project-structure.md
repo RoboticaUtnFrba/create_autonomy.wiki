@@ -1,5 +1,3 @@
-# Project structure
-
 1. `ca_bringup`
 
     Package containing only a set of launch files whose goal is to start the robot.
