@@ -70,39 +70,22 @@ sudo pkill -SIGHUP dockerd
 
 ## Step 3: Creating the container
 
-This repository contain the Dockerfile. Move into the directory containing the file and type
+This repository contains the Dockerfile. Move into the directory containing the file and type
 
 The command below will **create** the container from the base image if it doesn't exist and log you in.
 
 ```bash
-make create-<ROS_DISTRO>-nvidia
+./build
 ```
 
-Eg:
-
-```bash
-make create_kinetic_nvidia
-```
+The build script will automatically detect whether you are running with an Nvidia setup or not. 
 
 ## Step 4: Start the container
 
-To make it easier, execute the following command.
+To run the container, you can use the run script:
 
 ```bash
-./launch_docker.sh -d create_<ROS_DISTRO>_nvidia
-```
-
-Eg:
-
-```bash
-./launch_docker.sh -d create_kinetic_nvidia
-```
-
-Every time you launch the Docker container, you'll need to compile the workspace and source:
-
-```bash
-catkin_make -DCMAKE_BUILD_TYPE=Release -j4
-source devel/setup.bash
+./run
 ```
 
 # References
