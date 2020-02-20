@@ -1,5 +1,14 @@
 # ROS Melodic + Gazebo 9 on Docker
 
+### Index
+
+1. Install Docker
+2. Install NVIDIA (only if you have a GPU!)
+    a. Remove nvidia-docker
+    b. Install nvidia-docker2
+3. Create the container
+4. Start the container
+
 ## Step 1: Install Docker
 [Install docker](https://docs.docker.com/engine/installation/linux/ubuntu/) and [configure after postintalling it](https://docs.docker.com/install/linux/linux-postinstall/).
 
