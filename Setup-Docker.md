@@ -4,8 +4,11 @@
 
 1. Install Docker
 2. Install NVIDIA (only if you have a GPU!)
+
     a. Remove nvidia-docker
+
     b. Install nvidia-docker2
+
 3. Create the container
 4. Start the container
 
