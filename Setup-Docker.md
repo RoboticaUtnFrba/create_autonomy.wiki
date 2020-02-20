@@ -87,7 +87,7 @@ This repository contains the Dockerfile. Move into the directory containing the 
 The command below will **create** the container from the base image if it doesn't exist and log you in.
 
 ```bash
-./build
+./docker/build
 ```
 
 The build script will automatically detect whether you are running with an Nvidia setup or not. 
@@ -97,7 +97,7 @@ The build script will automatically detect whether you are running with an Nvidi
 To run the container, you can use the run script:
 
 ```bash
-./run
+./docker/run
 ```
 
 # References
