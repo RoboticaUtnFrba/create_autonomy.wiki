@@ -2,8 +2,10 @@
 |:--------------------:|:-------------:|:-------------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 |         `DEBUG`        |     false     | {true, false} | Run `gzserver` with debug flags. More info [here](https://github.com/ros-simulation/gazebo_ros_pkgs/blob/kinetic-devel/gazebo_ros/launch/empty_world.launch#L34). |
 |          `GUI`         |      true     | {true, false} | Disable Gazebo GUI (`gzclient`).                                                                                                                                  |
+| `LASER` |  rplidar | {astra, kinect, r200, rplidar, xtion_pro} | Select laser type for navigation.
 |   `LOCALIZATION`       |     none    | {none, amcl, slam} | Execute `slam_gmapping` for SLAM or `amcl` for localization.                                                                                                      |
 |      `NUM_ROBOTS`      |       1       |   [0 - Inf.)  | Spawn `NUM_ROBOTS` number of robots to the simulation.                                                                                                            |
 |        `PAUSED`        |     false     | {true, false} | Start the simulation paused. More info [here](https://github.com/ros-simulation/gazebo_ros_pkgs/blob/kinetic-devel/gazebo_ros/launch/empty_world.launch#L28).     |
 |         `RVIZ`         |      true     | {true, false} | Launch RViz.                                                                                                                                                      |
+| `STACK` | turtlebot | {roomblock, turtlebot} | Select the stack that the robot will support and have the sensors with.
 |       `VISUALIZE`      |     false     | {true, false} | Visualize rays.                                                                                                                                                   |
