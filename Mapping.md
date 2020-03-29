@@ -53,8 +53,17 @@ and it will generate a PGM.
 
 In order to create a map, you'll need to setup `slam_gmapping` in the robot. The description for that is described [here](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Simultaneous-Localization-and-Mapping-(SLAM)#slam_gmapping).
 
+For controlling the robot during the mapping process is recommended to move the robot with any of these methods:
+
+```bash
+# Use the keyboard
+roslaunch ca_tools keyboard_teleop.launch
+# Use the joystick
+roslaunch ca_tools joy_teleop.launch
+```
+
 After creating a map, you can generate the PGM and YAML files with `map_server`:
 
 ```bash
-# TODO
+rosrun map_server map_saver -f my_map
 ```
