@@ -21,7 +21,7 @@ The following page covers how to run localization algorithms with both the simul
 # Run cartographer in pure localization mode
 export LOCALIZATION=pure_localization
 # Specify the pbstream file associated with the environment
-export PBSTREAM=<pbstream_name>
+export PBSTREAM=house_map
 # If you want to see RViz, there is a launch file with a predefined setting
 export RVIZ=true
 export RVIZ_CONFIG=cartographer
