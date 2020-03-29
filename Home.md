@@ -14,6 +14,4 @@
 
 3. [Launching options](wiki/Launching-options)
 
-4. [Localization and mapping with `cartographer`](wiki/)
-
-5. [Simultaneous Localization and Mapping (SLAM)](wiki/Simultaneous-Localization-and-Mapping-(SLAM))
+4. [Simultaneous Localization and Mapping (SLAM)](wiki/Simultaneous-Localization-and-Mapping-(SLAM))
