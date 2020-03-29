@@ -1,6 +1,13 @@
-The following page covers how to run SLAM using [`slam_gmapping`](http://wiki.ros.org/slam_gmapping) package.
+The following page covers how to run SLAM using different algorithms with both the simulator (Gazebo) and the real robot:
 
-## Gazebo
+- [`slam_gmapping`](http://wiki.ros.org/slam_gmapping)
+- [`cartographer`](http://wiki.ros.org/cartographer)
+
+***
+
+## slam_gmapping
+
+### Gazebo
 
 `slam_gmapping` only works with one robot simultaneously.
 
@@ -19,9 +26,7 @@ roslaunch ca_gazebo create_maze.launch
 roslaunch ca_move_base send_goal.launch x:=0 y:=0 Y:=0
 ```
 
-***
-
-## Real robot
+### Real robot
 
 ```bash
 # Run driver
@@ -33,4 +38,12 @@ LASER=astra roslaunch ca_slam slam_gmapping.launch ns:=create
 rviz -d src/create_autonomy/ca_tools/rviz/navigation.rviz
 # Move robot with keyboard teleop
 rosrun ca_tools key_teleop.py __ns:=create
+```
+
+***
+
+## cartographer
+
+```bash
+# TODO
 ```
