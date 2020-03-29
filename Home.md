@@ -2,13 +2,9 @@
 
 1. [Getting started](wiki/Getting-started)
 
-    a. [ROS Melodic](wiki/Installing-ROS-Melodic)
+    a. [Setup Docker](wiki/Setup-Docker)
 
-    b. [Gazebo 9](wiki/Installing-Gazebo-9)
-
-    c. [Setup Docker](wiki/Setup-Docker) (optional)
-
-    d. [Project structure](wiki/Project-structure)
+    b. [Project structure](wiki/Project-structure)
 
 2. [Remote connection](wiki/Remote-connection)
 
