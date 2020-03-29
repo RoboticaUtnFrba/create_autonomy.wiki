@@ -30,7 +30,19 @@ rosservice call /write_state "filename: '<NAME>.pbstream'"
 ### Real robot
 
 ```bash
-# TODO
+# Set the robot unique identifier
+export ID=1
+# Run cartographer in mapping mode
+export LOCALIZATION=cartographer
+# Select sensor type
+export LASER=astra
+# Run the real robot
+roslaunch ca_bringup minimal.launch
+# Debugging
+export RVIZ_CONFIG=cartographer
+roslaunch ca_tools rviz.launch
+# Move around the robot using keyboard teleop
+roslaunch ca_tools keyboard_teleop.launch
 ```
 
 ### Extra notes
