@@ -27,8 +27,8 @@ export RVIZ=true
 export RVIZ_CONFIG=cartographer
 # Run gazebo in any environment (like a House)
 roslaunch ca_gazebo create_house.launch
-# Execute pure localization node
-roslaunch ca_cartographer pure_localization.launch load_state_filename:=<PbstreamFullPath>
+# Move around the robot using keyboard teleop
+roslaunch ca_tools keyboard_teleop.launch
 ```
 
 ### Real robot
