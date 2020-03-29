@@ -27,15 +27,19 @@ roslaunch ca_gazebo create_maze.launch
 ### Real robot
 
 ```bash
+# Set the robot unique identifier
+export ID=1
+# Run cartographer in mapping mode
+export LOCALIZATION=slam
+# Select sensor type
+export LASER=astra
 # Run driver
-LASER=astra roslaunch ca_bringup minimal.launch
-# Start navigation stuff
-LASER=astra roslaunch ca_slam depthimage_to_laserscan.launch
-LASER=astra roslaunch ca_slam slam_gmapping.launch ns:=create
+LASER=astra roslaunch ca_bringup complete.launch
 # Debugging
-rviz -d src/create_autonomy/ca_tools/rviz/navigation.rviz
+export RVIZ_CONFIG=navigation
+roslaunch ca_tools rviz.launch
 # Move robot with keyboard teleop
-rosrun ca_tools key_teleop.py __ns:=create
+roslaunch ca_tools keyboard_teleop.launch
 ```
 
 ***
