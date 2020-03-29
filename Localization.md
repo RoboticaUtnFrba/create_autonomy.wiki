@@ -15,7 +15,6 @@ The following page covers how to run localization algorithms with both the simul
 # Define amcl as localization algorithm
 export LOCALIZATION=amcl
 # Open RViz with its corresponding config file
-export RVIZ=true
 export RVIZ_CONFIG=localization
 # Select the sensor
 export LASER=rplidar
@@ -39,7 +38,6 @@ roslaunch ca_gazebo create_house.launch
 # Run cartographer in pure localization mode
 export LOCALIZATION=pure_localization
 # If you want to see RViz, there is a launch file with a predefined setting
-export RVIZ=true
 export RVIZ_CONFIG=cartographer
 # Run gazebo in any environment (like a House)
 roslaunch ca_gazebo create_house.launch
