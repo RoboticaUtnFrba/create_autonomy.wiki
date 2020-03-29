@@ -43,6 +43,9 @@ export RVIZ_CONFIG=cartographer
 roslaunch ca_tools rviz.launch
 # Move around the robot using keyboard teleop
 roslaunch ca_tools keyboard_teleop.launch
+# Try to close loops with the robot's trajectory
+# Once you are satisfied with the map, create the pbstream calling the proper service
+rosservice call /write_state "filename: '<NAME>.pbstream'"
 ```
 
 ### Extra notes
