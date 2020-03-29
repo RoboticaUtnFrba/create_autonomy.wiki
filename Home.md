@@ -14,4 +14,8 @@
 
 3. [Launching options](wiki/Launching-options)
 
-4. [Simultaneous Localization and Mapping (SLAM)](wiki/Simultaneous-Localization-and-Mapping-(SLAM))
+4. [Mapping](wiki/Mapping)
+
+5. [Localization](wiki/Localization)
+
+6. [Simultaneous Localization and Mapping (SLAM)](wiki/Simultaneous-Localization-and-Mapping-(SLAM))
