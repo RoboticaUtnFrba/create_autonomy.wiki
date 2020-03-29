@@ -19,6 +19,8 @@ export RVIZ=true
 export RVIZ_CONFIG=navigation
 # Specify only 1 robot (optional)
 export NUM_ROBOTS=1
+# Select the laser that the robot is using
+export LASER=astra
 # Open the simulation in a maze environment
 roslaunch ca_gazebo create_maze.launch
 # Send a goal with move_base
