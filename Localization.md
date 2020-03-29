@@ -38,8 +38,6 @@ roslaunch ca_gazebo create_house.launch
 ```bash
 # Run cartographer in pure localization mode
 export LOCALIZATION=pure_localization
-# Specify the pbstream file associated with the environment
-export PBSTREAM=house_map
 # If you want to see RViz, there is a launch file with a predefined setting
 export RVIZ=true
 export RVIZ_CONFIG=cartographer
