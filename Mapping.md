@@ -1,0 +1,52 @@
+The following page covers how to run mapping algorithms with both the simulator (Gazebo) and the real robot:
+
+- [`cartographer`](http://wiki.ros.org/cartographer)
+- [`slam_gmapping`](http://wiki.ros.org/slam_gmapping) + [`map_server`](http://wiki.ros.org/map_server)
+
+## cartographer
+
+**Note:** Multiple robots are not supported yet.
+
+### Gazebo
+
+```bash
+# Run cartographer in mapping mode
+export LOCALIZATION=cartographer
+# If you want to see RViz, there is a launch file with a predefined setting
+export RVIZ=true
+export RVIZ_CONFIG=cartographer
+# Run gazebo in any environment (like a House)
+roslaunch ca_gazebo create_house.launch
+# Run cartographer
+roslaunch ca_cartographer mapping_cartographer.launch
+# Move around the robot using keyboard teleop
+roslaunch ca_tools keyboard_teleop.launch
+# Try to close loops with the robot's trajectory
+# Once you are satisfied with the map, create the pbstream calling the proper service
+rosservice call /write_state "filename: '<NAME>.pbstream'"
+```
+
+### Real robot
+
+```bash
+# TODO
+```
+
+### Extra notes
+
+If you go and come again to the same start place `cartographer` will be able to define a loop closure.
+Enabling `ceres` (scan matching) improves the map quality.
+
+With `slam_gmapping`, after having mapped the environment, you generate a PGM calling a rosservice, in the case of `cartographer` the service generates a _pbstream_. If you want the PGM to use it with, for example, `map_server` + `amcl` you can call:
+
+```bash
+cartographer_pbstream_to_ros_map -pbstream_filename <PbstreamFullPath>
+```
+
+and it will generate a PGM.
+
+## slam_gmapping + map_server
+
+```bash
+# TODO
+```
