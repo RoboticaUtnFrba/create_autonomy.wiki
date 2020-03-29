@@ -36,8 +36,8 @@ export ID=1
 export LOCALIZATION=cartographer
 # Select sensor type
 export LASER=astra
-# Run the real robot
-roslaunch ca_bringup minimal.launch
+# Run the real robot with the whole navigation stack
+roslaunch ca_bringup complete.launch
 # Debugging
 export RVIZ_CONFIG=cartographer
 roslaunch ca_tools rviz.launch
