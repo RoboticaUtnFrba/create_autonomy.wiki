@@ -17,3 +17,5 @@
 4. Localization and mapping
 
 5. Navigation and planning
+
+6. [Simultaneous Localization and Mapping (SLAM)](wiki/Simultaneous-Localization-and-Mapping-(SLAM))
