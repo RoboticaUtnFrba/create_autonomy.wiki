@@ -17,6 +17,8 @@ export LOCALIZATION=cartographer
 # If you want to see RViz, there is a launch file with a predefined setting
 export RVIZ=true
 export RVIZ_CONFIG=cartographer
+# Select sensor type
+export LASER=rplidar
 # Run gazebo in any environment (like a House)
 roslaunch ca_gazebo create_house.launch
 # Move around the robot using keyboard teleop
