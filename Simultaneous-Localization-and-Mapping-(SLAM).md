@@ -22,9 +22,6 @@ export NUM_ROBOTS=1
 export LASER=astra
 # Open the simulation in a maze environment
 roslaunch ca_gazebo create_maze.launch
-# Send a goal with move_base
-# Specify the pose (x, y, yaw)
-roslaunch ca_move_base send_goal.launch x:=0 y:=0 Y:=0
 ```
 
 ### Real robot
