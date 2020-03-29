@@ -19,8 +19,6 @@ export RVIZ=true
 export RVIZ_CONFIG=cartographer
 # Run gazebo in any environment (like a House)
 roslaunch ca_gazebo create_house.launch
-# Run cartographer
-roslaunch ca_cartographer mapping_cartographer.launch
 # Move around the robot using keyboard teleop
 roslaunch ca_tools keyboard_teleop.launch
 # Try to close loops with the robot's trajectory
