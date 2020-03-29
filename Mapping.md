@@ -15,7 +15,6 @@ The following page covers how to run mapping algorithms with both the simulator 
 # Run cartographer in mapping mode
 export LOCALIZATION=cartographer
 # If you want to see RViz, there is a launch file with a predefined setting
-export RVIZ=true
 export RVIZ_CONFIG=cartographer
 # Select sensor type
 export LASER=rplidar
