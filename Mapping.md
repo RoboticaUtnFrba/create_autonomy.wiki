@@ -3,6 +3,8 @@ The following page covers how to run mapping algorithms with both the simulator 
 - [`cartographer`](http://wiki.ros.org/cartographer)
 - [`slam_gmapping`](http://wiki.ros.org/slam_gmapping) + [`map_server`](http://wiki.ros.org/map_server)
 
+***
+
 ## cartographer
 
 **Note:** Multiple robots are not supported yet.
@@ -44,6 +46,8 @@ cartographer_pbstream_to_ros_map -pbstream_filename <PbstreamFullPath>
 ```
 
 and it will generate a PGM.
+
+***
 
 ## slam_gmapping + map_server
 
