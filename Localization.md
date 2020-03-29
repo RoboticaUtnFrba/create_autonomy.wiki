@@ -1,11 +1,29 @@
 The following page covers how to run localization algorithms with both the simulator (Gazebo) and the real robot:
 
-- [amcl](http://wiki.ros.org/amcl)
-- [cartographer](http://wiki.ros.org/cartographer)
+- [`amcl`](http://wiki.ros.org/amcl) + [`map_server`](http://wiki.ros.org/map_server)
+- [`cartographer`](http://wiki.ros.org/cartographer)
 
 ***
 
-## amcl
+## amcl + map_server
+
+`amcl` needs a map to localize in the environment.
+
+### Gazebo
+
+```bash
+# Define amcl as localization algorithm
+export LOCALIZATION=amcl
+# Open RViz with its corresponding config file
+export RVIZ=true
+export RVIZ_CONFIG=localization
+# Select the sensor
+export LASER=rplidar
+# Run the simulation in the specified environment
+roslaunch ca_gazebo create_house.launch
+```
+
+### Real robot
 
 ```bash
 # TODO
