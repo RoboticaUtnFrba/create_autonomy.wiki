@@ -15,7 +15,6 @@ The following page covers how to run SLAM using different algorithms with both t
 # slam option runs slam_gmapping
 export LOCALIZATION=slam
 # Open RViz with navigation.rviz
-export RVIZ=true
 export RVIZ_CONFIG=navigation
 # Specify only 1 robot (optional)
 export NUM_ROBOTS=1
