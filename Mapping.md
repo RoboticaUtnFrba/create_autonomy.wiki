@@ -51,6 +51,10 @@ and it will generate a PGM.
 
 ## slam_gmapping + map_server
 
+In order to create a map, you'll need to setup `slam_gmapping` in the robot. The description for that is described [here](wiki/Simultaneous-Localization-and-Mapping-(SLAM)#slam_gmapping).
+
+After creating a map, you can generate the PGM and YAML files with `map_server`:
+
 ```bash
 # TODO
 ```
