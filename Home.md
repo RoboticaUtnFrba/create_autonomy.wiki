@@ -15,3 +15,5 @@
 5. [Localization](wiki/Localization)
 
 6. [Simultaneous Localization and Mapping (SLAM)](wiki/Simultaneous-Localization-and-Mapping-(SLAM))
+
+7. [Planning and navigation](wiki/Planning-and-navigation)
