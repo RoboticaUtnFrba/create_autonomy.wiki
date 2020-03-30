@@ -25,6 +25,8 @@ sudo gpasswd -a ${USER} docker
 sudo service docker restart
 ```
 
+**Reboot the machine** after doing these steps.
+
 ## Step 2: Use NVIDIA acceleration
 
 ### Install [nvidia-docker2](https://github.com/nvidia/nvidia-docker/wiki/Installation-(version-2.0))
