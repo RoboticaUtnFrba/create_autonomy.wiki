@@ -13,3 +13,12 @@ The following page covers how to run planning and [navigation](http://wiki.ros.o
 # Specify the pose (x, y, yaw)
 roslaunch ca_move_base send_goal.launch x:=0 y:=0 Y:=0
 ```
+
+### Planners
+
+In order to select planners you have two options:
+
+```bash
+export GLOBAL_PLANNER=navfn
+export LOCAL_PLANNER=dwa
+```
