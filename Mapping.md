@@ -48,6 +48,10 @@ roslaunch ca_tools keyboard_teleop.launch
 rosservice call /write_state "filename: '<NAME>.pbstream'"
 ```
 
+### Using the map
+
+Put the map (`.pbstream` file) into [`navigation/ca_cartographer/pbstream`](https://github.com/RoboticaUtnFrba/create_autonomy/tree/kinetic-devel/navigation/ca_cartographer/pbstream) sharing the name with the [world file](https://github.com/RoboticaUtnFrba/create_autonomy/tree/kinetic-devel/ca_gazebo/worlds).
+
 ### Extra notes
 
 If you go and come again to the same start place `cartographer` will be able to define a loop closure.
