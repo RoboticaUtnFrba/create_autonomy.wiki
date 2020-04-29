@@ -12,4 +12,5 @@
 |         `RVIZ`         |      `true`     | {`true`, `false`} | Launch RViz.                                                                                                                                                      
 | `RVIZ_CONFIG` | `robot_description` | (roscd ca_tools)/rviz/* | Define the RViz configuration file from the aforementioned directory.
 | `STACK` | `turtlebot` | {`roomblock`, `turtlebot`} | Select the stack that the robot will support and have the sensors with.
+| `VERBOSE` | `false` | {`true`, `false`} | Increase verbosity of Gazebo logs (show more data).
 |       `VISUALIZE`      |     `false`     | {`true`, `false`} | Visualize rays.                                                                                                                                                   |
