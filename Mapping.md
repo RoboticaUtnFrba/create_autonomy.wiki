@@ -1,6 +1,7 @@
 The following page covers how to run mapping algorithms with both the simulator (Gazebo) and the real robot:
 
 - [`cartographer`](http://wiki.ros.org/cartographer)
+- [`octomap_mapping`](https://github.com/OctoMap/octomap_mapping)
 - [`slam_gmapping`](http://wiki.ros.org/slam_gmapping) + [`map_server`](http://wiki.ros.org/map_server)
 
 ***
@@ -66,6 +67,31 @@ cartographer_pbstream_to_ros_map -pbstream_filename <PbstreamFullPath>
 and it will generate a PGM.
 
 ***
+
+## octomap
+
+Octomap is a 3D mapping technique using Octrees.
+
+### Gazebo
+
+```bash
+# Select a local planner (optional)
+export LOCAL_PLANNER=trajectory_rollout
+# Specify the RViz configuration file
+export RVIZ_CONFIG=octomap 
+# Octomap mapping is enabled with "octomap" keyword
+export LOCALIZATION=octomap
+# A 3D camera must be selected
+export LASER=astra
+# Launch an environment in Gazebo
+roslaunch ca_gazebo create_sweet_house_3.launch
+```
+
+### Real robot
+
+```bash
+# TODO
+```
 
 ## slam_gmapping + map_server
 
