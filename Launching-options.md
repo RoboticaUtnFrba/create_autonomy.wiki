@@ -5,7 +5,7 @@
 | `GLOBAL_PLANNER` | `navfn` | {`navfn`, `carrot`} | Available global planners. |
 |          `GUI`         |      true     | {`true`, `false`} | Disable Gazebo GUI (`gzclient`).                                                                                                                                  |
 | `LASER` |  `rplidar` | {`astra`, `kinect`, `r200`, `rplidar`, `xtion_pro`} | Select laser type for navigation.
-| `LOCAL_PLANNER` | `dwa` | {`dwa`, `trajectory_rollout`} | Available local planners.
+| `LOCAL_PLANNER` | `teb` | {`dwa`, `teb`, `trajectory_rollout`} | Available local planners.
 |   `LOCALIZATION`       |     `none`    | {`none`, `amcl`, `cartographer`, `octomap`, `pure_localization`, `slam`} | Select the algorithm to perform mapping, localization or SLAM.                                                                                                      |
 |      `NUM_ROBOTS`      |       `1`       |   [`0` - Inf.)  | Spawn `NUM_ROBOTS` number of robots to the simulation.                                                                                                            |
 |        `PAUSED`        |     `false`     | {`true`, `false`} | Start the simulation paused. More info [here](https://github.com/ros-simulation/gazebo_ros_pkgs/blob/kinetic-devel/gazebo_ros/launch/empty_world.launch#L28).     |
