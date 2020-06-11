@@ -26,6 +26,7 @@ To integrate `robot_localization` we need to first test sensor data individually
 
 - Provide a pose taken from a [laser scan matcher](https://wiki.ros.org/laser_scan_matcher) node
 - Have a script that moves the robot doing squares
+- Check ground truth readings for Gazebo
 
 And finally, it's time to debug the `robot_localization` package. For that, these tasks are proposed:
 
@@ -49,6 +50,7 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 - [ ] Compare wheel odometry readings in the real robot and simulation
 - [ ] Compare IMU readings in the real robot and simulation
 - [ ] Pose taken from a laser scan matcher node
+- [ ] Check ground truth readings for Gazebo
 - [ ] Script to move the robot doing squares
 - [ ] Check control rates
 - [ ] Tune `robot_localization` parameters
