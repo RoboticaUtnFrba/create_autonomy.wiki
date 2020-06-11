@@ -1,0 +1,60 @@
+# Introduction
+
+The idea behind this document is to define next steps to improve the localization of robot using [`robot_localization`](http://docs.ros.org/melodic/api/robot_localization/html/state_estimation_nodes.html) package. This means, providing a more stable transformation between `/base_footprint` and `/odom`.
+
+This task will affect both the real robot and the simulation.
+
+# Proposal
+
+`robot_localization` needs to have a proper _sensor configuration_ in order to work correctly. So, first, the wheel encoders will be checked:
+
+- Topic names
+- Transformations (Tf)
+- Rates
+- Tweak the covariance matrix
+- Position in the robot description
+
+One of the steps needed for this is to provide a stable IMU measurement but, for that, it's necessary to integrate the device with some filter:
+
+- Provide IMU and magnetometer raw information
+- Calibrate readings
+- Fuse readings to provide a single information
+
+After this is done, we need to compare both Gazebo and real robot data before proceeding.
+
+To integrate `robot_localization` we need to first test sensor data individually. But before, for debugging individually we need to have some tools:
+
+- Provide a pose taken from a [laser scan matcher](https://wiki.ros.org/laser_scan_matcher) node
+- Have a script that moves the robot doing squares
+
+And finally, it's time to debug the `robot_localization` package. For that, these tasks are proposed:
+
+- Check control rates
+- Tune `robot_localization` parameters
+
+# Action items
+
+- [X] Wheel odometry position in the robot_description
+- [ ] Wheel odometry topic name
+- [ ] Wheel odometry rate
+- [ ] Wheel odometry covariance
+- [ ] Provide IMU and magnetometer raw information
+- [ ] Calibrate readings
+- [ ] Fuse readings to provide a single information
+- [ ] IMU topic name
+- [ ] IMU rate
+- [ ] IMU covariance
+- [ ] IMU position in the robot_description
+- [ ] Robot transformations (Tf prefixes)
+- [ ] Compare wheel odometry readings in the real robot and simulation
+- [ ] Compare IMU readings in the real robot and simulation
+- [ ] Pose taken from a laser scan matcher node
+- [ ] Script to move the robot doing squares
+- [ ] Check control rates
+- [ ] Tune `robot_localization` parameters
+
+# Progress
+
+| TASK | PULL REQUEST | DATE |
+|-|-|-|
+| Wheel odometry position in the robot_description | - | June 11th 2020 |
