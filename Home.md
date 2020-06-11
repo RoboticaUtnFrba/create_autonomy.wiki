@@ -17,3 +17,9 @@
 6. [Simultaneous Localization and Mapping (SLAM)](wiki/Simultaneous-Localization-and-Mapping-(SLAM))
 
 7. [Planning and navigation](wiki/Planning-and-navigation)
+
+***
+
+## Design documents
+
+- [Tuning `robot_localization`](wiki/Tuning-robot-localization)
