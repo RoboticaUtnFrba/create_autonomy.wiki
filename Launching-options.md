@@ -10,7 +10,6 @@
 |      `NUM_ROBOTS`      |       `1`       |   [`0` - Inf.)  | Spawn `NUM_ROBOTS` number of robots to the simulation.                                                                                                            |
 |        `PAUSED`        |     `false`     | {`true`, `false`} | Start the simulation paused. More info [here](https://github.com/ros-simulation/gazebo_ros_pkgs/blob/kinetic-devel/gazebo_ros/launch/empty_world.launch#L28).     |
 |         `RVIZ`         |      `true`     | {`true`, `false`} | Launch RViz.                                                                                                                                                      
-| `RVIZ_CONFIG` | `robot_description` | (roscd ca_tools)/rviz/* | Define the RViz configuration file from the aforementioned directory.
 | `STACK` | `turtlebot` | {`roomblock`, `turtlebot`} | Select the stack that the robot will support and have the sensors with.
 | `VERBOSE` | `false` | {`true`, `false`} | Increase verbosity of Gazebo logs (show more data).
 |       `VISUALIZE`      |     `false`     | {`true`, `false`} | Visualize rays.                                                                                                                                                   |
