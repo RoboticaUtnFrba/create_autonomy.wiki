@@ -46,7 +46,7 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 - [ ] IMU rate
 - [ ] IMU covariance
 - [ ] IMU position in the robot_description
-- [ ] Robot transformations (Tf prefixes)
+- [ ] Robot transformations (Tf prefixes) and tests to prevent regressions
 - [ ] Compare wheel odometry readings in the real robot and simulation
 - [ ] Compare IMU readings in the real robot and simulation
 - [ ] Pose taken from a laser scan matcher node
