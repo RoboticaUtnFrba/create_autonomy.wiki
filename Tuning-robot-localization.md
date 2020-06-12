@@ -40,7 +40,7 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 | TASK | PULL REQUESTS | FINISH DATE |
 |-|-|-|
 | Wheel odometry position in the robot_description | - | June 11th, 2020 |
-| Wheel odometry topic name | | |
+| Wheel odometry topic name | - | June 12th, 2020 |
 | Wheel odometry rate | [205](https://github.com/RoboticaUtnFrba/create_autonomy/pull/205) | June 11th, 2020 |
 | Wheel odometry covariance | | |
 | Provide IMU and magnetometer raw information | | |
