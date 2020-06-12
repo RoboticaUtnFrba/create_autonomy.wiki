@@ -4,7 +4,7 @@ The idea behind this document is to define next steps to improve the localizatio
 
 This task will affect both the real robot and the simulation.
 
-**Milestone:** [https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Tuning-robot-localization](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Tuning-robot-localization)
+**Milestone:** [Localization](https://github.com/RoboticaUtnFrba/create_autonomy/milestone/11)
 
 # Proposal
 
