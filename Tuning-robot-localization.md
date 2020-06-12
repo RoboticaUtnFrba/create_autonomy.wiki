@@ -41,7 +41,7 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 |-|-|-|
 | Wheel odometry position in the robot_description | - | June 11th, 2020 |
 | Wheel odometry topic name | | |
-| Wheel odometry rate | GH-205 | June 11th, 2020 |
+| Wheel odometry rate | [205](https://github.com/RoboticaUtnFrba/create_autonomy/pull/205) | June 11th, 2020 |
 | Wheel odometry covariance | | |
 | Provide IMU and magnetometer raw information | | |
 | [Calibrate readings](https://github.com/RoboticaUtnFrba/create_autonomy/issues/57) | | |
@@ -54,7 +54,7 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 | Compare wheel odometry readings in the real robot and simulation | | |
 | Compare IMU readings in the real robot and simulation | | |
 | Pose taken from a laser scan matcher node | | |
-| Check ground truth readings for Gazebo | PR#204 | |
+| Check ground truth readings for Gazebo | [204](https://github.com/RoboticaUtnFrba/create_autonomy/pull/204) | June 11th, 2020 |
 | Script to move the robot doing squares | | |
 | Check control rates | | |
 | Tune `robot_localization` parameters | | |
