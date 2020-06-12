@@ -4,6 +4,8 @@ The idea behind this document is to define next steps to improve the localizatio
 
 This task will affect both the real robot and the simulation.
 
+**Milestone:** [https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Tuning-robot-localization](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Tuning-robot-localization)
+
 # Proposal
 
 `robot_localization` needs to have a proper _sensor configuration_ in order to work correctly. So, first, the wheel encoders will be checked:
