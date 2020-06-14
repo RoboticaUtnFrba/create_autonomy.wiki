@@ -44,7 +44,7 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 | Wheel odometry topic name | - | June 12th, 2020 |
 | Wheel odometry rate | [205](https://github.com/RoboticaUtnFrba/create_autonomy/pull/205) | June 11th, 2020 |
 | Wheel odometry covariance | | |
-| Provide IMU and magnetometer raw information | | |
+| Provide IMU and magnetometer raw information | [209](https://github.com/RoboticaUtnFrba/create_autonomy/pull/209) | |
 | [Calibrate readings](https://github.com/RoboticaUtnFrba/create_autonomy/issues/57) | | |
 | Fuse readings to provide a single information | | |
 | IMU topic name | | |
