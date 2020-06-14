@@ -61,3 +61,5 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 | Tune `robot_localization` parameters | | |
 
 # Progress notes
+
+![IMU MPU9255](https://i.imgur.com/MGwLWsJ.jpg)
