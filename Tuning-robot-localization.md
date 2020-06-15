@@ -58,7 +58,7 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 | Check ground truth readings for Gazebo | [204](https://github.com/RoboticaUtnFrba/create_autonomy/pull/204) | June 11th, 2020 |
 | Script to move the robot doing squares | | |
 | Check control rates | | |
-| Tune `robot_localization` parameters | | |
+| [Tune `robot_localization` parameters](http://docs.ros.org/melodic/api/robot_localization/html/preparing_sensor_data.html) | | |
 
 # Progress notes
 
