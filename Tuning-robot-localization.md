@@ -47,7 +47,7 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 | Provide IMU and magnetometer raw information | [209](https://github.com/RoboticaUtnFrba/create_autonomy/pull/209) | |
 | [Calibrate readings](https://github.com/RoboticaUtnFrba/create_autonomy/issues/57) | | |
 | Fuse readings to provide a single information | | |
-| IMU topic name | | |
+| [IMU topic name](https://www.ros.org/reps/rep-0145.html#topics) | | |
 | IMU rate | | |
 | IMU covariance | | |
 | IMU pose in the robot_description | [208](https://github.com/RoboticaUtnFrba/create_autonomy/pull/208) | June 14th, 2020 |
