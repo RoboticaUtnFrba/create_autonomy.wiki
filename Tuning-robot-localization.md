@@ -63,3 +63,9 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 # Progress notes
 
 ![IMU MPU9255](https://i.imgur.com/MGwLWsJ.jpg)
+
+## References
+
+- [IMU Odometry - Seattle Robotics](http://seattlerobotics.org/encoder/200610/Article3/IMU%20Odometry,%20by%20David%20Anderson.htm)
+- [Preparing Your Data for Use with `robot_localization`](http://docs.ros.org/melodic/api/robot_localization/html/preparing_sensor_data.html)
+- [REP 145: Conventions for IMU Sensor Drivers](https://www.ros.org/reps/rep-0145.html)
