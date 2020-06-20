@@ -39,69 +39,54 @@ This package wraps the C++ library [libcreate][libcreate], which uses iRobot's [
 
 #### Prerequisites
 
-* [ROS](http://wiki.ros.org/ROS/Installation) _Kinetic_ or _Melodic_
-* [Gazebo 7.14](http://gazebosim.org/tutorials?cat=install&tut=install_ubuntu&ver=7.0#Alternativeinstallation:step-by-step) or higher
-* Ubuntu packages: `python-rosdep`, `python-catkin-tools`
+* [ROS](http://wiki.ros.org/ROS/Installation) _Melodic_
+* [Gazebo 9](http://gazebosim.org/tutorials?cat=install&tut=install_ubuntu&ver=7.0#Alternativeinstallation:step-by-step) or higher
+* Ubuntu packages: `python-rosdep`, `python-catkin-tools`, `libqt4-dev`
 
 ``` bash
-sudo apt-get install git python-rosdep python-catkin-tools
+sudo apt-get install -y git python-rosdep python-catkin-tools libqt4-dev
 ```
 
 #### Compiling
 
 1. Create a catkin workspace
 
-``` bash
-mkdir -p ~/create_ws/src
-```
+    ``` bash
+    mkdir -p ~/create_ws/src
+    ```
 
 2. Clone this repo
 
-``` bash
-cd ~/create_ws/src
-
-git clone https://github.com/RoboticaUtnFrba/create_autonomy.git
-```
-
-3. Compile RTIMULib2
-
-```bash
-cd ~/create_ws/src/RTIMULib2/Linux && mkdir build && cd build
-
-sudo apt-get install -y libqt4-dev
-
-cmake ..
-
-make -j4
-
-sudo make install
-
-sudo ldconfig
-```
+    ``` bash
+    cd ~/create_ws/src
+    git clone https://github.com/RoboticaUtnFrba/create_autonomy.git
+    ```
 
 3. Install dependencies
 
-``` bash
-sudo apt-get install -y gstreamer1.0-tools libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev libgstreamer-plugins-good1.0-dev
+    I. Install RTIMULib
 
-cd ~/create_ws
+    ```bash
+    cd ~/create_ws
+    ./src/create_autonomy/sensors/ca_imu/scripts/install_rtimulib.sh
+    ```
 
-sudo apt install -y python3-vcstool
+    II. Install other dependencies
 
-vcs import src < src/create_autonomy/<DEVICE>.repos
+    ``` bash
+    cd ~/create_ws
+    sudo apt install -y python3-vcstool
+    vcs import src < src/create_autonomy/<DEVICE>.repos
+    rosdep update
+    rosdep install --from-paths src -i
+    ```
 
-rosdep update
+4. Build workspace
 
-rosdep install --from-paths src -i -y
-```
-
-4. Build  
-
-``` bash
-cd ~/create_ws
-
-catkin_make
-```
+    ``` bash
+    cd ~/create_ws
+    catkin_make -DCMAKE_BUILD_TYPE=Release
+    ```
 
 #### USB Permissions
 5. In order to connect to Create over USB, ensure your user is in the dialout group
