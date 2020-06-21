@@ -1,51 +1,63 @@
-### Robot-side
+## Use VNC
 
-#### Getting robot IP
+### [One-time only] Provide a public hostname
 
-In your computer, type:
+1. Install x11vnc: `sudo apt install -y x11vnc`
+2. Create a [NoIP](http://no-ip.com/) hostname with an **IPv6 IP**
+3. Setup [DUC](https://www.noip.com/support/knowledgebase/installing-the-linux-dynamic-update-client-on-ubuntu/) in Nvidia Jetson Nano to automatically assign the IP
 
-```sh
-$ nmap -sP 192.168.0.0/24
+### Power up
+
+Make sure the robot is turned on and connected to WiFi.
+
+### Connecting to the robot
+
+Establish an SSH tunnel from the robot to the local computer. **This process will request a password.**
+
+```bash
+sudo ssh create1@create1-nvidia.ddns.net -L 5900:localhost:5900 "x11vnc -display :0 -noxdamage -auth guess -usepw"
 ```
 
-Keep in mind that the IP might differ.
+Access to the screen through the port `5900`. Open [Remmina](https://remmina.org/) and select the option **VNC**, then use this address:
 
-Check the IP of the device that says *Raspberry Pi*.
-
-#### Configuring robot
-
-```sh
-$ ssh pi@pi.local
+```bash
+localhost:5900
 ```
 
-This process will request you the password.
+### Launching the robot stack
 
-#### Launching the node
+```bash
+# Configure the following settings
+export LASER=rplidar 
+export LOCALIZATION=pure_localization 
+export LOCAL_PLANNER=teb 
+export GLOBAL_PLANNER=navfn 
 
-Before launching the node you have to configure the proper environmental variables.
+roslaunch ca_bringup complete.launch
+```
+
+More settings can be found [here](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Launching-options).
+
+***
+
+## Connect to the ROS master
+
+Before launching any node you have to _configure the ROS master_ in the robot.
+
+```bash
+roscd ca_bringup/scripts
+
+source robot_network_config.sh
+```
+
+This command will return the IP of the robot that **you will need later**.
+
+In the host, run this:
 
 ```sh
 $ roscd ca_bringup/scripts
-$ source robot_network_config.sh
-$ roslaunch ca_bringup minimal.launch raspicam_receiver_IP:=<COMPUTER_IP>
-```
 
-You can get you computer IP doing: `hostname -I`.
-
-### Remote access side
-
-Configure the ROS network variables:
-
-```sh
-$ roscd ca_bringup/scripts
 $ source remote_access_config.sh <ROBOT_IP>
-```
-
-After this step, you can test the raspicam for example:
-
-```sh
-$ roslaunch ca_visual_odometry cam_mapping.launch
-$ rqt_image_view
 ```
 
 Whenever you open a new terminal, you'll have to configure the network variables again.
