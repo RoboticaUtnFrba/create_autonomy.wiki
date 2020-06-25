@@ -3,7 +3,7 @@
 |         `DEBUG`        |     `false`     | {`true`, `false`} | Run `gzserver` with debug flags. More info [here](https://github.com/ros-simulation/gazebo_ros_pkgs/blob/kinetic-devel/gazebo_ros/launch/empty_world.launch#L34). |
 | `ID` | `1` | [`1` - Inf.) | ID of the robot. This will set the namespace: `createID` → `create1`. This value is taken from the `NUM_ROBOTS` variable in the simulation.
 | `IMU` | `true` | {`true`, `false`} | Use the real IMU (MPU9255) |
-| `GLOBAL_PLANNER` | `navfn` | {`carrot`, `navfn`, `sbpl`} | Available global planners. |
+| `GLOBAL_PLANNER` | `navfn` | {`carrot`, `gbp`, `navfn`, `sbpl`} | Available global planners. |
 |          `GUI`         |      true     | {`true`, `false`} | Disable Gazebo GUI (`gzclient`).                                                                                                                                  |
 | `LASER` |  `rplidar` | {`astra`, `kinect`, `r200`, `rplidar`, `xtion_pro`} | Select laser type for navigation.
 | `LOCAL_PLANNER` | `teb` | {`dwa`, `teb`, `trajectory_rollout`} | Available local planners.
