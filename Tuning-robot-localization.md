@@ -45,9 +45,9 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 | Wheel odometry rate | [205](https://github.com/RoboticaUtnFrba/create_autonomy/pull/205) | June 11th, 2020 |
 | Wheel odometry covariance | | |
 | Provide IMU and magnetometer raw information | [209](https://github.com/RoboticaUtnFrba/create_autonomy/pull/209) | June 20th, 2020 |
-| [Calibrate readings](https://github.com/RoboticaUtnFrba/create_autonomy/issues/57) | [209](https://github.com/RoboticaUtnFrba/create_autonomy/pull/209) | |
-| Fuse IMU readings to provide a single information | [209](https://github.com/RoboticaUtnFrba/create_autonomy/pull/209) | |
-| [IMU topic name](https://www.ros.org/reps/rep-0145.html#topics) | [209](https://github.com/RoboticaUtnFrba/create_autonomy/pull/209) | |
+| [Calibrate readings](https://github.com/RoboticaUtnFrba/create_autonomy/issues/57) | [209](https://github.com/RoboticaUtnFrba/create_autonomy/pull/209) | June 20th, 2020 |
+| Fuse IMU readings to provide a single information | [209](https://github.com/RoboticaUtnFrba/create_autonomy/pull/209) | June 20th, 2020 |
+| [IMU topic name](https://www.ros.org/reps/rep-0145.html#topics) | [209](https://github.com/RoboticaUtnFrba/create_autonomy/pull/209) | June 20th, 2020 |
 | IMU rate | | |
 | IMU covariance | | |
 | IMU pose in the robot_description | [208](https://github.com/RoboticaUtnFrba/create_autonomy/pull/208) | June 14th, 2020 |
