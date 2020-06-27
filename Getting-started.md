@@ -2,7 +2,7 @@
 It wraps the C++ library [libcreate][libcreate], which uses iRobot's [Open Interface Specification][oi_spec].
 
 * Author: [Jacob Perron](http://jacobperron.ca) ([Autonomy Lab](http://autonomylab.org), [Simon Fraser University](http://www.sfu.ca))
-* Maintainer: [Emiliano Borghi](https://www.linkedin.com/in/e-borghiorue), [Ekumen](https://www.ekumenlabs.com/) & [UTN FRBA](https://www.frba.utn.edu.ar/en/)
+* Maintainer: [Emiliano Borghi](https://www.linkedin.com/in/e-borghiorue) ([Ekumen](https://www.ekumenlabs.com/), [UTN FRBA](https://www.frba.utn.edu.ar/en/))
 
 ## Getting started
 
