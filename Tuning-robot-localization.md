@@ -48,7 +48,7 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 | [Calibrate readings](https://github.com/RoboticaUtnFrba/create_autonomy/issues/57) | [209](https://github.com/RoboticaUtnFrba/create_autonomy/pull/209) | June 20th, 2020 |
 | Fuse IMU readings to provide a single information | [209](https://github.com/RoboticaUtnFrba/create_autonomy/pull/209) | June 20th, 2020 |
 | [IMU topic name](https://www.ros.org/reps/rep-0145.html#topics) | [209](https://github.com/RoboticaUtnFrba/create_autonomy/pull/209) | June 20th, 2020 |
-| IMU rate | | |
+| IMU rate | [220](https://github.com/RoboticaUtnFrba/create_autonomy/pull/220), [1](https://github.com/RoboticaUtnFrba/i2c_imu/pull/1) | June 27th, 2020 |
 | IMU covariance | | |
 | IMU pose in the robot_description | [208](https://github.com/RoboticaUtnFrba/create_autonomy/pull/208) | June 14th, 2020 |
 | Robot transformations (Tf prefixes) and tests to prevent regressions | | |
