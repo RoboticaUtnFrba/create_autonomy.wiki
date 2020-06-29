@@ -64,7 +64,20 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 
 ![IMU MPU9255](https://i.imgur.com/MGwLWsJ.jpg)
 
-## References
+## Calibrating IMU
+
+```bash
+/home/create1/RTIMULib/RTEllipsoidFit
+RTIMULibCal create1
+```
+
+This process will generate 3 files:
+
+- `create1.ini`
+- `magRaw.dta`
+- `magCorr.dta`
+
+# References
 
 - [IMU Odometry - Seattle Robotics](http://seattlerobotics.org/encoder/200610/Article3/IMU%20Odometry,%20by%20David%20Anderson.htm)
 - [Preparing Your Data for Use with `robot_localization`](http://docs.ros.org/melodic/api/robot_localization/html/preparing_sensor_data.html)
