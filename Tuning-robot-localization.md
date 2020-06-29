@@ -77,6 +77,8 @@ This process will generate 3 files:
 - `magRaw.dta`
 - `magCorr.dta`
 
+![MPU9255 calibration](https://i.imgur.com/2hAUo7K.png)
+
 # References
 
 - [IMU Odometry - Seattle Robotics](http://seattlerobotics.org/encoder/200610/Article3/IMU%20Odometry,%20by%20David%20Anderson.htm)
