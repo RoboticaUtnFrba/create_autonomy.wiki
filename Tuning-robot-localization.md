@@ -67,7 +67,7 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 ## Calibrating IMU
 
 ```bash
-/home/create1/RTIMULib/RTEllipsoidFit
+cd /home/create1/RTIMULib/RTEllipsoidFit
 RTIMULibCal create1
 ```
 
@@ -76,6 +76,14 @@ This process will generate 3 files:
 - `create1.ini`
 - `magRaw.dta`
 - `magCorr.dta`
+
+### Testing calibration
+
+```bash
+cd /home/create1/RTIMULib/RTEllipsoidFit
+octave
+run mag_cal.m
+```
 
 ![MPU9255 calibration](https://i.imgur.com/2hAUo7K.png)
 
