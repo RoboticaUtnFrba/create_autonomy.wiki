@@ -2,6 +2,7 @@ The following page covers how to run localization algorithms with both the simul
 
 - [`amcl`](http://wiki.ros.org/amcl) + [`map_server`](http://wiki.ros.org/map_server)
 - [`cartographer`](http://wiki.ros.org/cartographer)
+- [`lama`](http://wiki.ros.org/Large%20Maps%20Framework)
 
 ***
 
@@ -54,3 +55,22 @@ roslaunch ca_tools keyboard_teleop.launch
 ### Extra notes
 
 If you are going to use `cartographer` with pure localization, you don't need a PGM. `cartographer` will load the state of the _pbstream_ and will do the localization based on that.
+
+***
+
+## lama
+
+### Gazebo
+
+```bash
+export LOCALIZATION=lama
+export RVIZ=true
+export LASER=rplidar
+roslaunch ca_gazebo create_house.launch
+```
+
+### Real robot
+
+```bash
+# TODO
+```
