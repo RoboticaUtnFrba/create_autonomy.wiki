@@ -85,7 +85,7 @@ octave
 run mag_cal.m
 ```
 
-![MPU9255 calibration](https://i.imgur.com/2hAUo7K.png)
+![MPU9255 calibration](https://i.imgur.com/K6EBCe2.png)
 
 # References
 
