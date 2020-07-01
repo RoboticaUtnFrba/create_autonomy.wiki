@@ -1,6 +1,7 @@
 The following page covers how to run mapping algorithms with both the simulator (Gazebo) and the real robot:
 
 - [`cartographer`](http://wiki.ros.org/cartographer)
+- [`hector_slam`](http://wiki.ros.org/hector_slam)
 - [`octomap_mapping`](https://github.com/OctoMap/octomap_mapping)
 - [`slam_gmapping`](http://wiki.ros.org/slam_gmapping) + [`map_server`](http://wiki.ros.org/map_server)
 
@@ -65,6 +66,68 @@ cartographer_pbstream_to_ros_map -pbstream_filename <PbstreamFullPath>
 ```
 
 and it will generate a PGM.
+
+***
+
+## hector_slam
+
+### hector_slam + map_server
+
+#### Gazebo
+
+```bash
+export LOCALIZATION=hector_mapping
+export RVIZ=true
+export LASER=rplidar
+roslaunch ca_gazebo create_house.launch
+```
+On another console, move the robot around:
+
+```bash
+roslaunch ca_tools keyboard_teleop.launch
+```
+
+Map the environment and when finished, save the map:
+
+```bash
+rosrun map_server map_saver -f <NAME_OF_THE_ENVIRONMENT>
+```
+
+#### Real robot
+
+```bash
+# TODO
+```
+
+### hector_slam + geptiff
+
+#### Gazebo
+
+```bash
+export LOCALIZATION=hector_geotiff
+export RVIZ=true
+export LASER=rplidar
+roslaunch ca_gazebo create_house.launch
+```
+On another console, move the robot around:
+
+```bash
+roslaunch ca_tools keyboard_teleop.launch
+```
+
+Map the environment and when finished, save the map:
+
+```bash
+roslaunch ca_hector geotiff_map_saver.launch
+```
+
+This will store it under `ca_hector/maps` with the name `_ts.tif` and `_ts.tfw`, where is the name of the environment mapped.
+
+#### Real robot
+
+```bash
+# TODO
+```
 
 ***
 
