@@ -18,6 +18,8 @@
 
 7. [Planning and navigation](wiki/Planning-and-navigation)
 
+8. [Add a new sensor](wiki/Add-new-sensor)
+
 ***
 
 ## Design documents
