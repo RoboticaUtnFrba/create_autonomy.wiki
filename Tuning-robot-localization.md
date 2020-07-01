@@ -66,16 +66,14 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 
 ## Calibrating IMU
 
+Open `RTIMULibDemoGL` and calibrate the accelerometer and gyro.
+
 ```bash
 cd /home/create1/RTIMULib/RTEllipsoidFit
-RTIMULibCal create1
+RTIMULibDemoGL
 ```
 
-This process will generate 3 files:
-
-- `create1.ini`
-- `magRaw.dta`
-- `magCorr.dta`
+Rename the file `RTIMULib.ini` and `createN.ini` and move it to `ca_imu/config` directory.
 
 ### Testing calibration
 
