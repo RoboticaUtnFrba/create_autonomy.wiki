@@ -99,7 +99,7 @@ rosrun map_server map_saver -f <NAME_OF_THE_ENVIRONMENT>
 # TODO
 ```
 
-### hector_slam + geptiff
+### hector_slam + geotiff
 
 #### Gazebo
 
@@ -121,7 +121,7 @@ Map the environment and when finished, save the map:
 roslaunch ca_hector geotiff_map_saver.launch
 ```
 
-This will store it under `ca_hector/maps` with the name `_ts.tif` and `_ts.tfw`, where is the name of the environment mapped.
+This will store it under `ca_hector/maps` with the name `_ts.tif` and `_ts.tfw`, where is the name of the mapped environment.
 
 #### Real robot
 
