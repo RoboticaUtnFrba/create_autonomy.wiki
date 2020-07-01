@@ -87,6 +87,8 @@ run mag_cal.m
 
 ![MPU9255 calibration](https://i.imgur.com/K6EBCe2.png)
 
+[![Calibration video](https://i.imgur.com/tNeo9xw.png?1)](https://www.youtube.com/watch?v=oTph-mUU-9g)
+
 # References
 
 - [IMU Odometry - Seattle Robotics](http://seattlerobotics.org/encoder/200610/Article3/IMU%20Odometry,%20by%20David%20Anderson.htm)
