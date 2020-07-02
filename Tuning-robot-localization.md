@@ -66,6 +66,12 @@ And finally, it's time to debug the `robot_localization` package. For that, thes
 
 ## Calibrating IMU
 
+Before starting make sure `locale` is set to `en_US.UTF-8` to avoid having problems with decimals numbers (`,` vs `.`).
+
+```bash
+sudo update-locale LC_ALL=en_US.UTF-8
+```
+
 Open `RTIMULibDemoGL` and calibrate the accelerometer and gyro.
 
 ```bash
