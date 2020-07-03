@@ -176,3 +176,16 @@ After creating a map, you can generate the PGM and YAML files with `map_server`:
 ```bash
 rosrun map_server map_saver -f my_map
 ```
+
+
+***
+
+***
+
+# Exploration
+
+To automatically build a map, you can send the robot to explore the environment. This can be done with the [`explore_lite`](http://wiki.ros.org/explore_lite) package.
+
+```bash
+roslaunch ca_mapping_exploration explore_lite.launch
+```
