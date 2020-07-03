@@ -10,7 +10,7 @@
 
 3. [Launching options](wiki/Launching-options)
 
-4. [Mapping](wiki/Mapping)
+4. [Mapping and Exploration](wiki/Mapping-and-Exploration)
 
 5. [Localization](wiki/Localization)
 
