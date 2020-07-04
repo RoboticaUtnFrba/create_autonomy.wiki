@@ -16,15 +16,21 @@ It wraps the C++ library [libcreate][libcreate], which uses iRobot's [Open Inter
     vcs import . < create_autonomy/dependencies.repos
     ```
 
-2. [Setup Docker](wiki/Setup-Docker)
+2. Setup USB permissions in the host
 
-3. Build workspace
+    ```bash
+    source ~/create2/src/create_autonomy/ca_bringup/scripts/udev/create_rules.sh
+    ```
+
+3. [Setup Docker](wiki/Setup-Docker)
+
+4. Build workspace
 
     ``` bash
     catkin_make
     ```
 
-4. Have fun!
+5. Have fun!
 
 ## Contributions
 
