@@ -11,8 +11,9 @@ It wraps the C++ library [libcreate][libcreate], which uses iRobot's [Open Inter
     ``` bash
     cd ~/create2
     git clone https://github.com/RoboticaUtnFrba/create_autonomy.git
+    git clone https://github.com/RoboticaUtnFrba/libcreate.git
     sudo apt-get install -y python3-vcstool
-    vcs import . < create_autonomy/rpi.repos
+    vcs import . < create_autonomy/dependencies.repos
     ```
 
 2. [Setup Docker](wiki/Setup-Docker)
