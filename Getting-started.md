@@ -9,7 +9,7 @@ It wraps the C++ library [libcreate][libcreate], which uses iRobot's [Open Inter
 1. Clone this repo and its dependencies
 
     ``` bash
-    cd ~/create2
+    cd ~/create_ws
     git clone https://github.com/RoboticaUtnFrba/create_autonomy.git
     git clone https://github.com/RoboticaUtnFrba/libcreate.git
     sudo apt-get install -y python3-vcstool
@@ -19,7 +19,7 @@ It wraps the C++ library [libcreate][libcreate], which uses iRobot's [Open Inter
 2. Setup USB permissions in the host
 
     ```bash
-    source ~/create2/src/create_autonomy/ca_bringup/scripts/udev/create_rules.sh
+    source ~/create_ws/src/create_autonomy/ca_bringup/scripts/udev/create_rules.sh
     ```
 
 3. [Setup Docker](wiki/Setup-Docker)
@@ -27,6 +27,7 @@ It wraps the C++ library [libcreate][libcreate], which uses iRobot's [Open Inter
 4. Build workspace
 
     ``` bash
+    cd ~/create_ws
     catkin_make
     ```
 
