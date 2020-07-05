@@ -93,6 +93,10 @@ run mag_cal.m
 
 [![Calibration video](https://i.imgur.com/tNeo9xw.png?1)](https://www.youtube.com/watch?v=oTph-mUU-9g)
 
+## Mapping with the real robot and `hector_mapping`
+
+![Mapping with the real robot and hector_mapping](https://i.imgur.com/VSjkk6N.png)
+
 # References
 
 - [IMU Odometry - Seattle Robotics](http://seattlerobotics.org/encoder/200610/Article3/IMU%20Odometry,%20by%20David%20Anderson.htm)
