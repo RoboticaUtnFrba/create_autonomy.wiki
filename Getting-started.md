@@ -22,7 +22,7 @@ It wraps the C++ library [libcreate][libcreate], which uses iRobot's [Open Inter
     source ~/create_ws/src/create_autonomy/ca_bringup/scripts/udev/create_rules.sh
     ```
 
-3. [Setup Docker](wiki/Setup-Docker)
+3. [Setup Docker](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker)
 
 4. Build workspace
 
