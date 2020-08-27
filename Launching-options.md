@@ -5,7 +5,7 @@
 | `IMU` | `true` | {`true`, `false`} | Use the real IMU (MPU9255) |
 | `GLOBAL_PLANNER` | `navfn` | {`carrot`, `gbp`, `navfn`, `sbpl`} | Available global planners. |
 |          `GUI`         |      true     | {`true`, `false`} | Disable Gazebo GUI (`gzclient`).                                                                                                                                  |
-| `LASER` |  `rplidar` | {`astra`, `kinect`, `r200`, `rplidar`, `xtion_pro`} | Select laser type for navigation.
+| `LASER` |  `rplidar` | {`astra`, `d435`, `kinect`, `r200`, `rplidar`, `xtion_pro`} | Select laser type for navigation.
 | `LOCAL_PLANNER` | `teb` | {`dwa`, `teb`, `trajectory_rollout`} | Available local planners.
 |   `LOCALIZATION`       |     `none`    | {`none`, `amcl`, `cartographer`, `octomap`, `pure_localization`, `rtab`, `slam`} | Select the algorithm to perform mapping, localization or SLAM.                                                                                                      |
 |      `NUM_ROBOTS`      |       `1`       |   [`0` - Inf.)  | Spawn `NUM_ROBOTS` number of robots to the simulation.                                                                                                            |
