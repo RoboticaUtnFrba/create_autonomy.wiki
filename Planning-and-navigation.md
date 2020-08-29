@@ -1,11 +1,11 @@
 The following page covers how to run planning and [navigation](http://wiki.ros.org/navigation) algorithms with both the simulator (Gazebo) and the real robot:
 
-- [`move_base`](http://wiki.ros.org/move_base)
-- [`move_base_flex`](http://wiki.ros.org/move_base_flex)
+- [`move_base`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Planning-and-navigation#move_base)
+- [`move_base_flex`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Planning-and-navigation#move_base_flex)
 
 ***
 
-## move_base
+## [move_base](http://wiki.ros.org/move_base)
 
 `move_base` runs automatically so you only need to send goals and the robot will try to reach them.
 
@@ -21,7 +21,9 @@ roslaunch ca_gazebo create_house.launch
 roslaunch ca_move_base send_goal.launch x:=0 y:=0 Y:=0
 ```
 
-## move_base_flex
+***
+
+## [move_base_flex](http://wiki.ros.org/move_base_flex)
 
 ### Gazebo
 
