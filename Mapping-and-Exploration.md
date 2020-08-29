@@ -3,6 +3,7 @@ The following page covers how to run mapping algorithms with both the simulator 
 - [`cartographer`](http://wiki.ros.org/cartographer)
 - [`hector_slam`](http://wiki.ros.org/hector_slam)
 - [`octomap_mapping`](https://github.com/OctoMap/octomap_mapping)
+- [`rtabmap_ros`](http://wiki.ros.org/rtabmap_ros)
 - [`slam_gmapping`](http://wiki.ros.org/slam_gmapping) + [`map_server`](http://wiki.ros.org/map_server)
 
 ***
@@ -154,6 +155,32 @@ roslaunch ca_gazebo create_sweet_house_3.launch
 
 ```bash
 # TODO
+```
+
+***
+
+## RTAB-Map
+
+### Gazebo
+
+```bash
+# Select method
+export LOCALIZATION=rtab
+# Select a 3D camera
+export LASER=d435
+# Open simulator with RViz
+RVIZ=true roslaunch ca_gazebo create_sweet_house_5.launch
+```
+
+### Real robot
+
+```bash
+# Select method
+export LOCALIZATION=rtab
+# Select a 3D camera
+export LASER=d435
+# Bring up robot with RViz
+RVIZ=true roslaunch ca_bringup complete.launch
 ```
 
 ***
