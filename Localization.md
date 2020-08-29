@@ -1,12 +1,12 @@
 The following page covers how to run localization algorithms with both the simulator (Gazebo) and the real robot:
 
-- [`amcl`](http://wiki.ros.org/amcl) + [`map_server`](http://wiki.ros.org/map_server)
-- [`cartographer`](http://wiki.ros.org/cartographer)
-- [`lama`](http://wiki.ros.org/Large%20Maps%20Framework)
+- [`amcl`]()
+- [`cartographer`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Localization#cartographer)
+- [`lama`]()
 
 ***
 
-## amcl + map_server
+## [Adaptive Montecarlo Localization (AMCL)](http://wiki.ros.org/amcl)
 
 `amcl` needs a map to localize in the environment.
 
@@ -31,7 +31,7 @@ roslaunch ca_gazebo create_house.launch
 
 ***
 
-## cartographer
+## [cartographer](http://wiki.ros.org/cartographer)
 
 ### Gazebo
 
@@ -58,7 +58,7 @@ If you are going to use `cartographer` with pure localization, you don't need a 
 
 ***
 
-## lama
+## [Large Maps Framework (LaMa)](http://wiki.ros.org/Large%20Maps%20Framework)
 
 ### Gazebo
 
