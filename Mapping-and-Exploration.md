@@ -1,14 +1,16 @@
 The following page covers how to run mapping algorithms with both the simulator (Gazebo) and the real robot:
 
-- [`cartographer`](http://wiki.ros.org/cartographer)
-- [`hector_slam`](http://wiki.ros.org/hector_slam)
-- [`octomap_mapping`](https://github.com/OctoMap/octomap_mapping)
-- [`rtabmap_ros`](http://wiki.ros.org/rtabmap_ros)
-- [`slam_gmapping`](http://wiki.ros.org/slam_gmapping) + [`map_server`](http://wiki.ros.org/map_server)
+- [`cartographer`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#cartographer)
+- [`hector_slam`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#hector_slam)
+- [`octomap_mapping`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#octomap)
+- [`rtabmap_ros`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#rtab-map)
+- [`slam_gmapping`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#slam_gmapping)
+
+- [explore_lite`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#exploration)
 
 ***
 
-## cartographer
+## [cartographer](http://wiki.ros.org/cartographer)
 
 **Note:** Multiple robots are not supported yet.
 
@@ -70,7 +72,7 @@ and it will generate a PGM.
 
 ***
 
-## hector_slam
+## [hector_slam](http://wiki.ros.org/hector_slam)
 
 ### hector_slam + map_server
 
@@ -132,7 +134,7 @@ This will store it under `ca_hector/maps` with the name `_ts.tif` and `_ts.tfw`,
 
 ***
 
-## octomap
+## [octomap](https://github.com/OctoMap/octomap_mapping)
 
 Octomap is a 3D mapping technique using Octrees.
 
@@ -159,7 +161,7 @@ roslaunch ca_gazebo create_sweet_house_3.launch
 
 ***
 
-## RTAB-Map
+## [RTAB-Map](http://wiki.ros.org/rtabmap_ros)
 
 ### Gazebo
 
@@ -185,7 +187,7 @@ RVIZ=true roslaunch ca_bringup complete.launch
 
 ***
 
-## slam_gmapping + map_server
+## [slam_gmapping](http://wiki.ros.org/slam_gmapping)
 
 In order to create a map, you'll need to setup `slam_gmapping` in the robot. The description for that is described [here](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Simultaneous-Localization-and-Mapping-(SLAM)#slam_gmapping).
 
@@ -209,7 +211,7 @@ rosrun map_server map_saver -f my_map
 
 ***
 
-# Exploration
+# [Exploration](http://wiki.ros.org/explore_lite)
 
 To automatically build a map, you can send the robot to explore the environment. This can be done with the [`explore_lite`](http://wiki.ros.org/explore_lite) package.
 
