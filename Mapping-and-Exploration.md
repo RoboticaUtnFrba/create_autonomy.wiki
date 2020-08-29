@@ -6,7 +6,7 @@ The following page covers how to run mapping algorithms with both the simulator 
 - [`rtabmap_ros`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#rtab-map)
 - [`slam_gmapping`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#slam_gmapping)
 
-- [explore_lite`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#exploration)
+- [`explore_lite`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#exploration)
 
 ***
 
