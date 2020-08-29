@@ -1,8 +1,8 @@
 The following page covers how to run localization algorithms with both the simulator (Gazebo) and the real robot:
 
-- [`amcl`]()
+- [`amcl`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Localization#adaptive-montecarlo-localization-amcl)
 - [`cartographer`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Localization#cartographer)
-- [`lama`]()
+- [`lama`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Localization#large-maps-framework-lama)
 
 ***
 
