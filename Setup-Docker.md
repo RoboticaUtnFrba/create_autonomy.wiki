@@ -4,7 +4,7 @@
 
 1. [Install Docker](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-1-install-docker)
 2. [Install `nvidia-container-toolkit`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-2-install-nvidia-container-toolkit)
-3. [Create the container](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-3-build-the-image)
+3. [Build the image](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-3-build-the-image)
 4. [Start the container](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-4-start-the-container)
 
 ## Step 1: Install Docker
