@@ -1,11 +1,12 @@
-# ROS Melodic + Gazebo 9 on Docker
+# Setup Docker image for local development
 
 ### Index
 
-1. Install Docker
+1. [Install Docker](wiki/Setup-Docker#step-1-install-docker)
 2. Install `nvidia-container-toolkit`
 3. Create the container
 4. Start the container
+5. References
 
 ## Step 1: Install Docker
 
