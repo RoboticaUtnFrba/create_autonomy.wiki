@@ -5,9 +5,13 @@ This guide explains how to setup Docker for local development NOT intended to be
 ### Index
 
 0. [Prerequisites](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-prerequisites)
-  a. [Create workspace](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-a-create-workspace)
-  b. [Install Docker](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-c-install-docker)
-  c. [Install `nvidia-container-toolkit`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-c-install-nvidia-container-toolkit)
+
+    a. [Create workspace](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-a-create-workspace)
+
+    b. [Install Docker](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-c-install-docker)
+
+    c. [Install `nvidia-container-toolkit`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-c-install-nvidia-container-toolkit)
+
 1. [Build the image](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-1-build-the-image)
 2. [Start the container](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-2-start-the-container)
 
