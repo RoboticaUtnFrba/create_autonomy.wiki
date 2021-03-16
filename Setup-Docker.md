@@ -4,9 +4,8 @@
 
 1. [Install Docker](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-1-install-docker)
 2. [Install `nvidia-container-toolkit`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-2-install-nvidia-container-toolkit)
-3. [Create the container](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-3)
-4. [Start the container](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-4)
-5. [References](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#references)
+3. [Create the container](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-3-build-the-image)
+4. [Start the container](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-4-start-the-container)
 
 ## Step 1: Install Docker
 
@@ -36,36 +35,42 @@ sudo gpasswd -a ${USER} docker
 sudo service docker restart
 ```
 
-**Reboot the machine** after doing these steps.
-
 ## Step 2: Install `nvidia-container-toolkit`
+
+In order to use the GPU within Docker, you need to install `nvidia-container-toolkit`.
 
 ```bash
 sudo apt-get install -y nvidia-container-toolkit
 ```
 
-## Step 3: Creating the container
+**Notes:** 
 
-This repository contains the Dockerfile. Move into the directory containing the file and type
+- For Ubuntu 20.04, this step might not work. If so, check [this link](https://www.server-world.info/en/note?os=Ubuntu_20.04&p=nvidia&f=2).
 
-The command below will **create** the container from the base image if it doesn't exist and log you in.
+- **Reboot the machine** after moving onto the next step.
+
+## Step 3: Build the image
+
+The development image needs to be built the first time, and it will install all the dependencies that the robot will require.
+
+Go to the root of this repository and execute:
 
 ```bash
+cd /path/to/create_autonomy
+
 ./docker/build
 ```
 
-The build script will automatically detect whether you are running with an Nvidia setup or not. 
+The build script will automatically detect whether you have an NVIDIA GPU or not. 
 
 ## Step 4: Start the container
 
-To run the container, you can use the run script:
+To execute the container, you can use the run script:
 
 ```bash
 ./docker/run
 ```
 
-# References
+----
 
-* http://wiki.ros.org/docker/Tutorials/Docker
-* http://wiki.ros.org/docker/Tutorials/Hardware%20Acceleration
-* http://wiki.ros.org/docker/Tutorials/GUI
+More information can be found in [this Jupyter Notebook](https://github.com/RoboticaUtnFrba/ros-workshop/blob/master/notebooks/01_docker.ipynb).
