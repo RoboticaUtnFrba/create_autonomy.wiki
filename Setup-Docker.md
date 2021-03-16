@@ -89,7 +89,7 @@ cd cd ~/create_ws/src/create_autonomy
 ./docker/build
 ```
 
-The build script will automatically detect whether you have an NVIDIA GPU or not. 
+This step may take a lot of time!
 
 ## Step 2: Start the container
 
