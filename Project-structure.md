@@ -45,9 +45,29 @@
 
 12. `navigation`
 
-    a. `ca_localization`
+    a. `ca_behavior_tree`
+
+    Implements a behavior tree to navigate the robot with advanced capabilities.
+
+    b. `ca_cartographer`
+
+    Package that allows the robot to map and localize using Google Cartographer.
+
+    c. `ca_control`
+
+    ROS Control package to directly interact with the hardware interface in ROS.
+
+    d. `ca_hector`
+
+    SLAM package to use Hector SLAM.
+
+    e. `ca_localization`
 
     Implements localization using Kalman filters through the `robot_localization` package.
+
+    f. `ca_mapping_exploration`
+
+    Package to make the robot explore unknown environments.
 
     b. `ca_move_base`
 
@@ -69,6 +89,10 @@
 
 13. `sensors`
 
-    a. `ca_imu`
+    a. `ca_camera`
+
+    Camera package to bring up different cameras.
+
+    b. `ca_imu`
 
     IMU driver for [MPU9255](https://store.invensense.com/products/detail/MPU9255-InvenSense-Inc/520231/).
