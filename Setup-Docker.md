@@ -1,13 +1,35 @@
 # Setup Docker image for local development
 
+This guide explains how to setup Docker for local development NOT intended to be used in a robot.
+
 ### Index
 
-1. [Install Docker](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-1-install-docker)
-2. [Install `nvidia-container-toolkit`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-2-install-nvidia-container-toolkit)
-3. [Build the image](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-3-build-the-image)
-4. [Start the container](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-4-start-the-container)
+0. [Prerequisites](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-prerequisites)
+  a. [Create workspace](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-a-create-workspace)
+  b. [Install Docker](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-c-install-docker)
+  c. [Install `nvidia-container-toolkit`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-c-install-nvidia-container-toolkit)
+1. [Build the image](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-1-build-the-image)
+2. [Start the container](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-2-start-the-container)
 
-## Step 1: Install Docker
+## Step 0.a: Create workspace
+
+- Create the following directory structure in your machine
+
+```bash
+mkdir -p ~/create_ws/src
+```
+
+- Clone this repo inside
+
+```bash
+cd ~/create_ws/src
+
+git clone git@github.com:RoboticaUtnFrba/create_autonomy.git
+```
+
+This process will require you to setup your SSH keys. More information can be found in [this Jupyter Notebook](https://github.com/RoboticaUtnFrba/ros-workshop/blob/master/notebooks/01_docker.ipynb).
+
+## Step 0.b: Install Docker
 
 Install docker and configure after post-installing it:
 
@@ -35,7 +57,7 @@ sudo gpasswd -a ${USER} docker
 sudo service docker restart
 ```
 
-## Step 2: Install `nvidia-container-toolkit`
+## Step 0.c: Install `nvidia-container-toolkit`
 
 In order to use the GPU within Docker, you need to install `nvidia-container-toolkit`.
 
@@ -49,28 +71,24 @@ sudo apt-get install -y nvidia-container-toolkit
 
 - **Reboot the machine** after moving onto the next step.
 
-## Step 3: Build the image
+## Step 1: Build the image
 
 The development image needs to be built the first time, and it will install all the dependencies that the robot will require.
 
 Go to the root of this repository and execute:
 
 ```bash
-cd /path/to/create_autonomy
+cd cd ~/create_ws/src/create_autonomy
 
 ./docker/build
 ```
 
 The build script will automatically detect whether you have an NVIDIA GPU or not. 
 
-## Step 4: Start the container
+## Step 2: Start the container
 
 To execute the container, you can use the run script:
 
 ```bash
 ./docker/run
 ```
-
-----
-
-More information can be found in [this Jupyter Notebook](https://github.com/RoboticaUtnFrba/ros-workshop/blob/master/notebooks/01_docker.ipynb).
