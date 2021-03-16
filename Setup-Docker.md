@@ -6,16 +6,18 @@ This guide explains how to setup Docker for local development NOT intended to be
 
 0. [Prerequisites](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-prerequisites)
 
-    a. [Create workspace](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-a-create-workspace)
+    a. [Create workspace](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-a-create-workspace)
 
-    b. [Install Docker](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-c-install-docker)
+    b. [Install Docker](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-b-install-docker)
 
-    c. [Install `nvidia-container-toolkit`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-0-c-install-nvidia-container-toolkit)
+    c. [Install `nvidia-container-toolkit`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-c-install-nvidia-container-toolkit)
 
 1. [Build the image](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-1-build-the-image)
 2. [Start the container](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Setup-Docker#step-2-start-the-container)
 
-## Step 0.a: Create workspace
+## Step 0: Prerequisites
+
+### Step a: Create workspace
 
 - Create the following directory structure in your machine
 
@@ -33,7 +35,7 @@ git clone git@github.com:RoboticaUtnFrba/create_autonomy.git
 
 This process will require you to setup your SSH keys. More information can be found in [this Jupyter Notebook](https://github.com/RoboticaUtnFrba/ros-workshop/blob/master/notebooks/01_docker.ipynb).
 
-## Step 0.b: Install Docker
+### Step b: Install Docker
 
 Install docker and configure after post-installing it:
 
@@ -61,7 +63,7 @@ sudo gpasswd -a ${USER} docker
 sudo service docker restart
 ```
 
-## Step 0.c: Install `nvidia-container-toolkit`
+### Step c: Install `nvidia-container-toolkit`
 
 In order to use the GPU within Docker, you need to install `nvidia-container-toolkit`.
 
