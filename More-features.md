@@ -8,4 +8,10 @@ This page lists more features of the robot:
 
 - Control with a phone
 
-- ...
+- Multi-robot coordination (swarm)
+
+- Exploration
+
+- Behavior Tree
+
+- ROS Control
