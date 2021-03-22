@@ -18,7 +18,9 @@
 
 7. [Planning and navigation](wiki/Planning-and-navigation)
 
-8. [Add a new sensor](wiki/Add-new-sensor)
+8. [More features](wiki/More-features)
+
+9. [Add a new sensor](wiki/Add-new-sensor)
 
 ***
 
