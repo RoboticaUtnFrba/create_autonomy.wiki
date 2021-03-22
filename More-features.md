@@ -15,3 +15,5 @@ This page lists more features of the robot:
 - Behavior Tree
 
 - ROS Control
+
+- Custom planners (Jump Point Search global planner)
