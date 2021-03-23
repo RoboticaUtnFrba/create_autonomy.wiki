@@ -1,8 +1,8 @@
 The following page covers how to run planning and [navigation](http://wiki.ros.org/navigation) algorithms with both the simulator (Gazebo) and the real robot.
 
-- [Navigation architectures](wiki/Planning-and-navigation#navigation-architectures)
-- [Planners](wiki/Planning-and-navigation#planners)
-- [Control system](wiki/Planning-and-navigation#control-system)
+- [Navigation architectures](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Planning-and-navigation#navigation-architectures)
+- [Planners](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Planning-and-navigation#planners)
+- [Control system](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Planning-and-navigation#control-system)
 
 # Navigation architectures
 
@@ -55,6 +55,20 @@ In order to select planners you have [several options](https://github.com/Roboti
 export GLOBAL_PLANNER=navfn
 export LOCAL_PLANNER=dwa
 ```
+
+## Global planners
+
+- [Carrot](http://wiki.ros.org/carrot_planner)
+- [GBP](http://wiki.ros.org/global_planner)
+- [Jump Point Search](https://github.com/eborghi10/jps_global_planner)
+- [Navfn (Dijkstra)](http://wiki.ros.org/navfn)
+- [Search-Based Planning Library (SBPL)](http://wiki.ros.org/sbpl)
+
+## Local planners
+
+- [Dynamic-Window Approach (DWA)](http://wiki.ros.org/dwa_local_planner)
+- [Timed Elastic Band (TEB)](http://wiki.ros.org/teb_local_planner)
+- Trajectory Rollout
 
 # Control system
 
