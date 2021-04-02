@@ -20,7 +20,7 @@ export RVIZ=true
 # Select the sensor
 export LASER=rplidar
 # Run the simulation in the specified environment
-roslaunch ca_gazebo create_house.launch
+roslaunch ca_gazebo create_sweet_house_5.launch
 ```
 
 ### Real robot
