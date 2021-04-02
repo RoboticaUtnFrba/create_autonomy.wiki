@@ -21,8 +21,8 @@ Exploration packages:
 ```bash
 # Run cartographer in mapping mode
 export LOCALIZATION=cartographer
-# If you want to see RViz, there is a launch file with a predefined setting
-export RVIZ_CONFIG=cartographer
+# Set this to true if you want to open RViz
+export RVIZ=true
 # Select sensor type
 export LASER=rplidar
 # Run gazebo in any environment (like a House)
@@ -46,7 +46,7 @@ export LASER=astra
 # Run the real robot with the whole navigation stack
 roslaunch ca_bringup complete.launch
 # Debugging
-export RVIZ_CONFIG=cartographer
+export RVIZ=true
 roslaunch ca_tools rviz.launch
 # Move around the robot using keyboard teleop
 roslaunch ca_tools keyboard_teleop.launch
@@ -145,8 +145,8 @@ Octomap is a 3D mapping technique using Octrees.
 ```bash
 # Select a local planner (optional)
 export LOCAL_PLANNER=trajectory_rollout
-# Specify the RViz configuration file
-export RVIZ_CONFIG=octomap 
+# Open RViz
+export RVIZ=true 
 # Octomap mapping is enabled with "octomap" keyword
 export LOCALIZATION=octomap
 # A 3D camera must be selected
@@ -172,8 +172,10 @@ roslaunch ca_gazebo create_sweet_house_3.launch
 export LOCALIZATION=rtab
 # Select a 3D camera
 export LASER=d435
+# Open RViz
+export RVIZ=true
 # Open simulator with RViz
-RVIZ=true roslaunch ca_gazebo create_sweet_house_5.launch
+roslaunch ca_gazebo create_sweet_house_5.launch
 ```
 
 ### Real robot
@@ -183,8 +185,10 @@ RVIZ=true roslaunch ca_gazebo create_sweet_house_5.launch
 export LOCALIZATION=rtab
 # Select a 3D camera
 export LASER=d435
+# Open RViz
+export RVIZ=true
 # Bring up robot with RViz
-RVIZ=true roslaunch ca_bringup complete.launch
+roslaunch ca_bringup complete.launch
 ```
 
 ***
