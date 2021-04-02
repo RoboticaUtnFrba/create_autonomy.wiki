@@ -85,7 +85,7 @@ This package uses an Extended Kalman Filter (EKF) to improve the local estimate 
 ### Gazebo
 
 ```bash
-# Don't use a global localization algorithm
+# Don't use a global localization algorithm (optional)
 export LOCALIZATION=
 # Open RViz
 export RVIZ=true
@@ -93,11 +93,21 @@ export RVIZ=true
 export LASER=rplidar
 # Run the simulation in an empty environment
 roslaunch ca_gazebo create_empty_world.launch
+# Move the robot with the keyboard
+roslaunch ca_tools keyboard_teleop.launch
 ```
 
 To visualize the data correctly in RViz, set the reference frame to `odom`:
 
 ![RViz](https://i.imgur.com/8rcp5wf_d.webp?maxwidth=760&fidelity=grand)
+
+Also, enable the wheel and fused  odometries:
+
+![Odometries](https://i.imgur.com/eNO59nB.png)
+
+You should see something like this:
+
+![Sensor Fusion](https://i.imgur.com/k9HKR02.png)
 
 ### Real robot
 
