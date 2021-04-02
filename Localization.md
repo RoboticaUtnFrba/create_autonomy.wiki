@@ -95,6 +95,10 @@ export LASER=rplidar
 roslaunch ca_gazebo create_empty_world.launch
 ```
 
+To visualize the data correctly in RViz, set the reference frame to `odom`:
+
+![RViz](https://i.imgur.com/8rcp5wf_d.webp?maxwidth=760&fidelity=grand)
+
 ### Real robot
 
 ```bash
