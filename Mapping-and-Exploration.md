@@ -219,7 +219,18 @@ rosrun map_server map_saver -f my_map
 
 # [Exploration](http://wiki.ros.org/explore_lite)
 
-To automatically build a map, you can send the robot to explore the environment. This can be done with the [`explore_lite`](http://wiki.ros.org/explore_lite) package.
+To automatically build a map, you can send the robot to explore the environment. This can be done with `explore_lite` which is a greedy frontier-based exploration package.
+
+Launch the robot in a cave with a mapping/SLAM algorithm:
+
+```bash
+export LOCALIZATION=hector_mapping
+export RVIZ=true
+export LASER=rplidar
+roslaunch ca_gazebo create_cave.launch
+```
+
+Then, run the exploration node:
 
 ```bash
 roslaunch ca_mapping_exploration explore_lite.launch
