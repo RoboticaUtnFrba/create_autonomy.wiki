@@ -3,6 +3,7 @@ The following page covers how to run localization algorithms with both the simul
 - [`amcl`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Localization#adaptive-montecarlo-localization-amcl)
 - [`cartographer`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Localization#cartographer)
 - [`lama`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Localization#large-maps-framework-lama)
+- [`robot_localization`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Localization#robot_localization)
 
 ***
 
@@ -67,6 +68,31 @@ export LOCALIZATION=lama
 export RVIZ=true
 export LASER=rplidar
 roslaunch ca_gazebo create_house.launch
+```
+
+### Real robot
+
+```bash
+# TODO
+```
+
+***
+
+## [robot_localization](http://docs.ros.org/en/melodic/api/robot_localization/html/index.html)
+
+This package uses an Extended Kalman Filter (EKF) to improve the local estimate of the robot pose.
+
+### Gazebo
+
+```bash
+# Don't use a global localization algorithm
+export LOCALIZATION=
+# Open RViz
+export RVIZ=true
+# Select any sensor
+export LASER=rplidar
+# Run the simulation in an empty environment
+roslaunch ca_gazebo create_empty_world.launch
 ```
 
 ### Real robot
