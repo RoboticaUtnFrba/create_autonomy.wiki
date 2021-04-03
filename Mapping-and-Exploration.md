@@ -171,3 +171,5 @@ Then, run the exploration node:
 ```bash
 roslaunch ca_mapping_exploration explore_lite.launch
 ```
+
+**Note**: Cartographer doesn't work with exploration because how it represents the map.
