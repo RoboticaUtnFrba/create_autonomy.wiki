@@ -2,7 +2,7 @@ The following page covers how to run mapping algorithms with both the simulator 
 
 - [`cartographer`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#cartographer)
 - [`hector_slam`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#hector_slam)
-- [`octomap_mapping`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#octomap)
+- [`octomap`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#octomap)
 - [`rtabmap_ros`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#rtab-map)
 - [`slam_gmapping`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Mapping-and-Exploration#slam_gmapping)
 
@@ -138,7 +138,9 @@ This will store it under `ca_hector/maps` with the name `_ts.tif` and `_ts.tfw`,
 
 ## [octomap](https://github.com/OctoMap/octomap_mapping)
 
-Octomap is a 3D mapping technique using Octrees.
+Octomap is a 3D mapping technique using Octrees:
+
+> Hornung, A., Wurm, K.M., Bennewitz, M. et al. OctoMap: an efficient probabilistic 3D mapping framework based on octrees. Auton Robot 34, 189–206 (2013). https://doi.org/10.1007/s10514-012-9321-0
 
 ### Gazebo
 
@@ -149,10 +151,10 @@ export LOCAL_PLANNER=trajectory_rollout
 export RVIZ=true 
 # Octomap mapping is enabled with "octomap" keyword
 export LOCALIZATION=octomap
-# A 3D camera must be selected
+# A 3D camera MUST be selected
 export LASER=astra
 # Launch an environment in Gazebo
-roslaunch ca_gazebo create_sweet_house_3.launch
+roslaunch ca_gazebo create_sweet_house_5.launch
 ```
 
 ### Real robot
