@@ -152,7 +152,7 @@ export RVIZ=true
 # Octomap mapping is enabled with "octomap" keyword
 export LOCALIZATION=octomap
 # A 3D camera MUST be selected
-export LASER=astra
+export LASER=d435
 # Launch an environment in Gazebo
 roslaunch ca_gazebo create_sweet_house_5.launch
 ```
