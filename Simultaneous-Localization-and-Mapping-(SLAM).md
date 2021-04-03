@@ -46,8 +46,6 @@ roslaunch ca_tools keyboard_teleop.launch
 
 ## [`cartographer`](http://wiki.ros.org/cartographer)
 
-**Note:** Multiple robots are not supported yet.
-
 ### Gazebo
 
 ```bash
@@ -55,10 +53,10 @@ roslaunch ca_tools keyboard_teleop.launch
 export LOCALIZATION=cartographer
 # Set this to true if you want to open RViz
 export RVIZ=true
-# Select sensor type
+# Use a 2D sensor
 export LASER=rplidar
 # Run gazebo in any environment (like a House)
-roslaunch ca_gazebo create_house.launch
+roslaunch ca_gazebo create_sweet_house_5.launch
 # Move around the robot using keyboard teleop
 roslaunch ca_tools keyboard_teleop.launch
 # Try to close loops with the robot's trajectory
