@@ -1,46 +1,8 @@
 The following page covers how to run SLAM using different algorithms with both the simulator (Gazebo) and the real robot:
 
-- [`slam_gmapping`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Simultaneous-Localization-and-Mapping-(SLAM)#slam_gmapping)
 - [`cartographer`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Simultaneous-Localization-and-Mapping-(SLAM)#cartographer)
-
-***
-
-## [`slam_gmapping`](http://wiki.ros.org/slam_gmapping)
-
-### Gazebo
-
-`slam_gmapping` only works with one robot simultaneously.
-
-```bash
-# slam option runs slam_gmapping
-export LOCALIZATION=slam
-# Open RViz with navigation.rviz
-export RVIZ_CONFIG=navigation
-# Specify only 1 robot (optional)
-export NUM_ROBOTS=1
-# Select the laser that the robot is using
-export LASER=astra
-# Open the simulation in a maze environment
-roslaunch ca_gazebo create_maze.launch
-```
-
-### Real robot
-
-```bash
-# Set the robot unique identifier
-export ID=1
-# Run cartographer in mapping mode
-export LOCALIZATION=slam
-# Select sensor type
-export LASER=astra
-# Run driver
-LASER=astra roslaunch ca_bringup complete.launch
-# Debugging
-export RVIZ_CONFIG=navigation
-roslaunch ca_tools rviz.launch
-# Move robot with keyboard teleop
-roslaunch ca_tools keyboard_teleop.launch
-```
+- [`rtab`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Simultaneous-Localization-and-Mapping-(SLAM)#rtab)
+- [`slam_gmapping`](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Simultaneous-Localization-and-Mapping-(SLAM)#slam_gmapping)
 
 ***
 
@@ -101,3 +63,65 @@ cartographer_pbstream_to_ros_map -pbstream_filename <PbstreamFullPath>
 ```
 
 and it will generate a PGM.
+
+
+***
+
+## [`rtab`](http://wiki.ros.org/rtabmap_ros)
+
+### Gazebo
+
+```bash
+export LOCALIZATION=rtab
+# Open RViz
+export RVIZ=true
+# Select the RGBD camera that the robot will use
+export LASER=d435
+# Open the simulation in an environment
+roslaunch ca_gazebo create_sweet_house_5.launch
+```
+
+### Real robot
+
+```bash
+TODO
+```
+
+***
+
+## [`slam_gmapping`](http://wiki.ros.org/slam_gmapping)
+
+### Gazebo
+
+`slam_gmapping` only works with one robot simultaneously.
+
+```bash
+# slam option runs slam_gmapping
+export LOCALIZATION=slam
+# Open RViz with navigation.rviz
+export RVIZ=true
+# Specify only 1 robot (optional)
+export NUM_ROBOTS=1
+# Select the laser that the robot is using
+export LASER=astra
+# Open the simulation in a maze environment
+roslaunch ca_gazebo create_maze.launch
+```
+
+### Real robot
+
+```bash
+# Set the robot unique identifier
+export ID=1
+# Run cartographer in mapping mode
+export LOCALIZATION=slam
+# Select sensor type
+export LASER=astra
+# Run driver
+LASER=astra roslaunch ca_bringup complete.launch
+# Debugging
+export RVIZ_CONFIG=navigation
+roslaunch ca_tools rviz.launch
+# Move robot with keyboard teleop
+roslaunch ca_tools keyboard_teleop.launch
+```
