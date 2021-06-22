@@ -1,3 +1,16 @@
+## Table of contents
+
+1. Connect to the robot
+    1. Use VNC
+        1. Provide a public hostname
+        2. Power up
+        3. Connecting to the robot
+        4. Launching the robot stack
+    2. Use SSH
+    3. Connect to the ROS master
+
+---
+
 ## Use VNC
 
 ### [One-time only] Provide a public hostname
