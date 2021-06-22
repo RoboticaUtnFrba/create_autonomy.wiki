@@ -56,7 +56,7 @@ In order to use a custom hostname, you'll need to setup a DNS provider (in this 
 Establish an SSH tunnel from the robot to the local computer. **This process will request a password.**
 
 ```bash
-sudo ssh create1@create1-nvidia.ddns.net -L 5900:localhost:5900 "x11vnc -display :0 -noxdamage -auth guess -usepw"
+sudo ssh create1@create1-nvidia.ddns.net -L 5900:localhost:5900 "x11vnc -display :0 -noxdamage -auth guess -usepw -geometry 1920x1080"
 ```
 
 Access to the screen through the port `5900`. Open [Remmina](https://remmina.org/) and select the option **VNC**, then use this address:
