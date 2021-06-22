@@ -7,7 +7,7 @@
         3. Connecting to the robot
         4. Launching the robot stack
     2. Use SSH
-    3. Connect to the ROS master
+    3. [Connect to the ROS master](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Remote-connection#connect-to-the-ros-master)
 
 ---
 
