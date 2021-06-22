@@ -1,3 +1,11 @@
+This page explains how to connect to a real robot and execute commands from your local computer.
+
+The first section explains how to setup or get a hostname. This is, a static URL address that we will use to connect to the robot instead of the IP.
+
+The second section presents two ways of connecting to the robot using the hostname.
+
+And the third section brings up the robot stack.
+
 ## Table of contents
 
 0. [Provide a public hostname](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Remote-connection#provide-a-public-hostname)
