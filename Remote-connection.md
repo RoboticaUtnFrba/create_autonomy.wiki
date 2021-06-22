@@ -101,8 +101,10 @@ Whenever you open a new terminal, you'll have to configure the network variables
 
 ### Launch the robot stack
 
+Configure the following settings:
+
 ```bash
-# Configure the following settings
+export RVIZ=true
 export LASER=rplidar
 export LOCALIZATION=slam
 export LOCAL_PLANNER=teb
