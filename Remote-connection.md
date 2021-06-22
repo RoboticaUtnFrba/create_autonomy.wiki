@@ -1,29 +1,49 @@
 ## Table of contents
 
-1. Connect to the robot
-    1. Use VNC
-        1. Provide a public hostname
-        2. Power up
-        3. Connecting to the robot
-        4. Launching the robot stack
-    2. Use SSH
-    3. [Connect to the ROS master](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Remote-connection#connect-to-the-ros-master)
+0. [Provide a public hostname]()
+    1. [Use the machine name]()
+    2. [Use a DNS provider]()
+1. [Connect to the robot]()
+    1. [Use VNC]()
+    2. [Use SSH]()
+        1. [Visualize topics remotely]()
+2. [Launch the robot stack]()
 
 ---
 
+
+# Provide a public hostname
+
+## Use the machine name
+
+Machines (like the one in the robot) contain a username and a hostname as you can see in the terminal once you open one:
+
+```
+create1 @ create1-nvidia
+```
+
+If you want to get it, execute:
+
+```bash
+$ hostname
+create1-nvidia
+```
+
+We'll use this name to connect to the **remote computer**.
+
+## Use a DNS provider
+
+In order to use a custom hostname, you'll need to setup a DNS provider (in this case NoIP). You only need to run this **once**:
+
+1. Install `x11vnc`: `sudo apt install -y x11vnc`
+2. Create a [NoIP](http://no-ip.com/) hostname (a URL that will be linked to your robot) with an **IPv6 IP**
+3. Setup a [Dynamic Update Client (DUC)](https://www.noip.com/support/knowledgebase/installing-the-linux-dynamic-update-client-on-ubuntu/) in Nvidia Jetson Nano to automatically assign the IP
+
+
+
+# Connect to the robot
+
 ## Use VNC
-
-### [One-time only] Provide a public hostname
-
-1. Install x11vnc: `sudo apt install -y x11vnc`
-2. Create a [NoIP](http://no-ip.com/) hostname with an **IPv6 IP**
-3. Setup [DUC](https://www.noip.com/support/knowledgebase/installing-the-linux-dynamic-update-client-on-ubuntu/) in Nvidia Jetson Nano to automatically assign the IP
-
-### Power up
-
-Make sure the robot is turned on and connected to WiFi.
-
-### Connecting to the robot
 
 Establish an SSH tunnel from the robot to the local computer. **This process will request a password.**
 
@@ -37,23 +57,17 @@ Access to the screen through the port `5900`. Open [Remmina](https://remmina.org
 localhost:5900
 ```
 
-### Launching the robot stack
+## Use SSH
+
+An SSH terminal is simpler but you won't be able to see RViz directly:
 
 ```bash
-# Configure the following settings
-export LASER=rplidar 
-export LOCALIZATION=pure_localization 
-export LOCAL_PLANNER=teb 
-export GLOBAL_PLANNER=navfn 
-
-roslaunch ca_bringup complete.launch
+ssh create1@create1-nvidia.local
 ```
 
-More settings can be found [here](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Launching-options).
+Make sure you're using the hostname appending `.local` at the end if it's the machine name.
 
-***
-
-## Connect to the ROS master
+### Visualize the topics remotely
 
 Before launching any node you have to _configure the ROS master_ in the robot.
 
@@ -68,9 +82,26 @@ This command will return the IP of the robot that **you will need later**.
 In the host, run this:
 
 ```sh
-$ roscd ca_bringup/scripts
+roscd ca_bringup/scripts
 
-$ source remote_access_config.sh <ROBOT_IP>
+source remote_access_config.sh <ROBOT_IP>
 ```
 
 Whenever you open a new terminal, you'll have to configure the network variables again.
+
+
+
+### Launch the robot stack
+
+```bash
+# Configure the following settings
+export LASER=rplidar
+export LOCALIZATION=slam
+export LOCAL_PLANNER=teb
+export GLOBAL_PLANNER=navfn
+export NAVIGATION=move_base
+
+roslaunch ca_bringup complete.launch
+```
+
+More settings can be found [here](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Launching-options).
