@@ -6,7 +6,11 @@
 
     b. [Project structure](wiki/Project-structure)
 
-2. [Remote connection](wiki/Remote-connection)
+2. Connection to the robot
+
+    a. [Remote connection](wiki/Remote-connection)
+
+    b. [Local connection](wiki/Local-connection)
 
 3. [Launching options](wiki/Launching-options)
 
