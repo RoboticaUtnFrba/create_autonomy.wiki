@@ -7,16 +7,16 @@ This examples uses two USB devices:
 
 ## Table of contents
 
-1. [Configure Udev rules]()
+1. [Configure Udev rules](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Local-connection#configure-udev-rules)
 
-    a. [Create rules for iRobot Create 2]()
+    a. [Create rules for iRobot Create 2](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Local-connection#create-rules-for-irobot-create-2)
 
-    b. [Create rules for RPLidar A2]()
+    b. [Create rules for RPLidar A2](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Local-connection#create-rules-for-rplidar-a2)
 
-    c. [Check rules]()
+    c. [Check rules](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Local-connection#check-rules)
 
-2. [Open Docker image]()
-3. [Run example]()
+2. [Open Docker image](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Local-connection#open-docker-image)
+3. [Run example](https://github.com/RoboticaUtnFrba/create_autonomy/wiki/Local-connection#run-example)
 
 ---
 
