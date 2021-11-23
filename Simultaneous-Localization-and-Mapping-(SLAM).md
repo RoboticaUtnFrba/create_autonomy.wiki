@@ -59,7 +59,7 @@ Enabling `ceres` (scan matching) improves the map quality.
 With `slam_gmapping`, after having mapped the environment, you generate a PGM calling a rosservice, in the case of `cartographer` the service generates a _pbstream_. If you want the PGM to use it with, for example, `map_server` + `amcl` you can call:
 
 ```bash
-cartographer_pbstream_to_ros_map -pbstream_filename <PbstreamFullPath>
+rosrun cartographer_ros cartographer_pbstream_to_ros_map -pbstream_filename <PbstreamFullPath>
 ```
 
 and it will generate a PGM.
